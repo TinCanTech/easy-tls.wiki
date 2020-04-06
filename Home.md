@@ -11,8 +11,9 @@ Minimum requirements:
 * Openvpn 2.4
 * Easy-RSA 3.0.7
 
-Supports all "popular" OS.
+Supports all "popular" OS:
 * Minimum requirement: All code must be compatible with EasyRSA3 for Windows.
 
-To install, simply copy the `easytls` script to your `easyrsa3` working directory.
+Installation:
+* Simply copy the `easytls` script to your `easyrsa3` working directory.
 
