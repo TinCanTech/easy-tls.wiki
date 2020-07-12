@@ -17,3 +17,5 @@ Supports all "popular" OS:
 Installation:
 * Simply copy the `easytls` script to your `easyrsa3` working directory.
 
+Howto:
+* https://github.com/TinCanTech/easy-tls/blob/master/Howto.txt
