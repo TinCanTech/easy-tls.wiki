@@ -20,11 +20,27 @@ Installation:
 Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/Howto.txt
 
-THE FOLLOWING ITEMS NEED TO BE ADDED TO `Howto.txt`
+The following items can also be found in `howto.txt` or NEED TO BE ADDED TO IT!
 
 Using "Cache ID"
-* `easytls` saves the CA fingerprint to a text file which `tls-crypt-v2-verify.sh` reads, instead of using `openssl` to extract the CA fingerprint from the certificate.
+* `easytls` saves the CA-Identity to a text file which `tls-crypt-v2-verify.sh` reads, instead of using `openssl` to extract the CA fingerprint and `sed` to format it.
 
-* Currently, use option `--cache-id`.  See respective `help` for usage details.
+* Use: EasyTLS command `save-id` and `tls-crypt-v2-verify.sh` option `--cache-id`.  See respective `help` for usage details.
 
-* My test showed an almost 1 second improvement running the unit test **a lot**.
+  My test showed an almost 1 second improvement running the unit test **a lot**.
+
+Using "Preload Cache ID"
+* Load the CA-Identity as a command line parameter when OpenVPN calls `tls-crypt-v2-verify.sh`.
+ This eliminates the need to repeatedly `cat` the CA-Identity file.
+
+* Use: `tls-crypt-v2-verify.sh` option `--preload-cache-id`.  See `help` for usage details.
+
+
+What is CA-Identity ?
+* CA-Identity is the CA fingerprint formatted to one contiguous string.
+
+  EG:
+
+  openssl fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
+
+  EasyTLS CA-Identity format: `SHA1_Fingerprint=95:DC:<..snipped..>:03:DA`
