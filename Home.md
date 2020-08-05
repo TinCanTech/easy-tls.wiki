@@ -20,7 +20,7 @@ Installation:
 Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/Howto.txt
 
-The following items can also be found in `howto.txt` or NEED TO BE ADDED TO IT!
+The following items can also be found in `EasTLS-Howto.txt` or NEED TO BE ADDED TO IT!
 
 Using "Cache ID"
 * `easytls` saves the CA-Identity to a text file which `tls-crypt-v2-verify.sh` reads, instead of using `openssl` to extract the CA fingerprint and `sed` to format it.
