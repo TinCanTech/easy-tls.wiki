@@ -41,6 +41,6 @@ The following items can also be found in `EasyTLS-Howto.txt` or NEED TO BE ADDED
 
   EG:
 
-  openssl fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
+  `openssl` fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
 
-  EasyTLS CA-Identity format: `95DC <..snipped..> 03DA`
+  EasyTLS CA-Identity format: `95DC<..snipped..>03DA`
