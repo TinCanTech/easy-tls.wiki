@@ -3,3 +3,20 @@
 Save your client hardware-address into the client key-metadata and 
 then have the server verify the client key hardware-address to the 
 client pushed hardware-address.
+
+hardware-address = MAC address, or what ever ..
+
+## Use
+
+Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:<br>
+```
+easytls --hw-addr=ab1234567890 --hw-addr=cd0987654321 --hw-addr=0000000000 build-tls-crypt-v2-client server-01 client-05 tincantech
+```
+
+In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be the client Ethernet and Wifi MAC addresses.
+
+The `--hw-addr=0000000000` has a special purpose, as does `--hw-addr=FFFFFFFFFFFF`
+
+Using the `easytls-cryptv2-client-connect.sh` to verify the hardware-address these addresses have specific meaning:
+* `--hw-addr=0000000000` allows the client to login from any device but only one device at a time and only the first device.
+* `--hw-addr=FFFFFFFFFFFF` allows the client to login from any device any number of times.  This option is dependent upon OpenVPN Server `--duplicate-cn` status.
