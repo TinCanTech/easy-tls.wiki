@@ -4,16 +4,21 @@ EasyTLS TLS-Crypt-V2 `metadata` honours the intent as detailed [here, by syzzer]
 EasyTLS creates the following client metadata single-word fields:
 
 1.  `easytls` <br>
+    Automatically created <br>
     `$EASYTLS_VERSION` is completely ignored except for the encryption of the key ..
 
-2.   `CA-Identity` <br>
-     This is the CA-certificate-fingerprint hexadecimal value only. <br>
+2.  `CA-Identity` <br>
+    Automatically created <br>
+    This is the CA-certificate-fingerprint hexadecimal value only. <br>
 
 3.  `Client-certificate-serial-number` <br>
+    Automatically created <br>
 
 4.  `Client-certificate-CommonName` <br>
+    Automatically created <br>
 
 5.  `Creation-Date` <br>
+    Automatically created <br>
     `%s     seconds since 1970-01-01 00:00:00 UTC` <br>
 
 6.  `Custom-Group` <br>
