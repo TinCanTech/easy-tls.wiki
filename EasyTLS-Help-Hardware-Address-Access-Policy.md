@@ -21,3 +21,8 @@ Using the `easytls-cryptv2-client-connect.sh` to verify the hardware-address the
 * `--hw-addr=000000000000` allows the client to connect from any device but only one device at a time and only the first device.
 * `--hw-addr=FFFFFFFFFFFF` allows the client to connect from any device any number of times. <br>
   This option is dependent upon OpenVPN Server `--duplicate-cn` option.
+
+**Note:** <br>
+The client must use OpenVPN option `--push-peer-info` in order to push the hardware-address. <br>
+This is not fool proof because a suitably skilled client can edit the OpenVPN source code and forge their hardware-address. <br>
+The server side verification script `easytls=cryptv2-client-connect.sh` has not been released yet. <br>
