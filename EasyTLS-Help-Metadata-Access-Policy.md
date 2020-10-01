@@ -56,6 +56,6 @@ EasyTLS creates the following client metadata single-word fields:
 
 7.  `Hardware-Address-Hardware-Address ..` <br>
     User defined by option `--hw-addr` <br>
-    Default: `$EASYTLS_VERSION` (Ignored, unless specified)<br>
+    Default: `000000000000` (Ignored, unless specified)<br>
     `Hardware-Address` can be specified multiple times. (eg. Client Ethernet & Wifi) <br>
     See: https://github.com/TinCanTech/easy-tls/wiki/EasyTLS-Help-Hardware-Address-Access-Policy <br>
