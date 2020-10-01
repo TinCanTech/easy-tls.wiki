@@ -22,10 +22,12 @@ EasyTLS creates the following client metadata single-word fields:
     `%s     seconds since 1970-01-01 00:00:00 UTC` <br>
 
 6.  `Custom-Group` <br>
+    User defined by option `-c|custom-group` <br>
     Default: `EASYTLS` (Ignored, unless specified)<br>
     `easytls-cryptv2-verify.sh` default Custom-Group: `EASYTLS` <br>
 
 7.  `Hardware-Address-Hardware-Address ..` <br>
+    User defined by option `--hw-addr` <br>
     Default: `$EASYTLS_VERSION` (Ignored, unless specified)<br>
     https://github.com/TinCanTech/easy-tls/wiki/EasyTLS-Help-Hardware-Address-Access-Policy <br>
     `Hardware-Address` can be specified multiple times. (eg. Client Ethernet & Wifi)
