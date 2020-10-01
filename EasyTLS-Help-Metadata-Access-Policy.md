@@ -1,7 +1,7 @@
 # Metadata access policy details
 EasyTLS TLS-Crypt-V2 `metadata` honours the intent as detailed [here, by syzzer](https://github.com/OpenVPN/openvpn/blob/master/doc/tls-crypt-v2.txt).
 
-EasyTLS creates the following metadata single-word fields:
+EasyTLS creates the following client metadata single-word fields:
 
 1.  `easytls` <br>
     `$EASYTLS_VERSION` is completely ignored except for the encryption of the key ..
