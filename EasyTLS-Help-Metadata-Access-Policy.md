@@ -20,6 +20,7 @@ EasyTLS creates the following metadata single-word fields:
     Default: `EASYTLS` (Ignored, unless specified)<br>
     `easytls-cryptv2-verify.sh` default Custom-Group: `EASYTLS` <br>
 
-7.  `Hardware-Address Hardware-Address ..` <br>
+7.  `Hardware-Address-Hardware-Address ..` <br>
     Default: `$EASYTLS_VERSION` (Ignored, unless specified)<br>
-    https://github.com/TinCanTech/easy-tls/wiki/EasyTLS-Help-Hardware-Address-Access-Policy#use
+    https://github.com/TinCanTech/easy-tls/wiki/EasyTLS-Help-Hardware-Address-Access-Policy#use <br>
+    `Hardware-Address` can be specified multiple times. (eg. Client Ethernet & Wifi)
