@@ -18,5 +18,5 @@ In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be th
 The `--hw-addr=0000000000` has a special purpose, as does `--hw-addr=FFFFFFFFFFFF`
 
 Using the `easytls-cryptv2-client-connect.sh` to verify the hardware-address these addresses have specific meaning:
-* `--hw-addr=0000000000` allows the client to login from any device but only one device at a time and only the first device.
+* `--hw-addr=000000000000` allows the client to login from any device but only one device at a time and only the first device.
 * `--hw-addr=FFFFFFFFFFFF` allows the client to login from any device any number of times.  This option is dependent upon OpenVPN Server `--duplicate-cn` option.
