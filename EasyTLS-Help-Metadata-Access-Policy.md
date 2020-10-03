@@ -18,7 +18,7 @@ EasyTLS creates the following client metadata single-word fields:
     * The default method is to use `openssl` to generate the CA fingerprint each time.<br>
     * The second method is to read the CA-Identity file. (Faster)<br>
       Example: `easytls-cryptv2-verify.sh --cache-id`<br>
-      The CA-Identity file is automatically created by EasyTLS.<br>
+      Create The CA-Identity file using `./easytls save-id`.<br>
     * The third method is to preload the CA-Identity as a parameter to calling the script. (Fastest)<br>
       Example: `easytls-cryptv2-verify.sh --preload-cache-id=<CA-IDENTITY>`<br>
       CA-IDENTITY can be copied from the CA-Identity file.<br>
