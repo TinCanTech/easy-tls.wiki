@@ -17,4 +17,5 @@ In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be th
 
 **Note:** <br>
 The client must use OpenVPN option `--push-peer-info` in order to push the hardware-address. <br>
-This is not fool proof because OpenVPN source code is open. <br>
+This is not _fool_ proof .. OpenVPN source code is open. <br>
+
