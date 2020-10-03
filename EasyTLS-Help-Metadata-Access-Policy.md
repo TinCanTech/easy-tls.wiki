@@ -44,8 +44,8 @@ EasyTLS creates the following client metadata single-word fields:
     Automatically created <br>
     `%s     seconds since 1970-01-01 00:00:00 UTC` <br>
     This field is automatically checked. <br>
-    Use `easytls-cryptv2-verify.sh  -t|--tls-age=<Days>` to specify your desired expiration date.<br>
-    Disable this check by using `easytls-cryptv2-verify.sh  -t|--tls-age=0` <br>
+    Use `easytls-cryptv2-verify.sh  -x|--max-tls-age=<Days>` to specify your desired expiration date.<br>
+    Disable this check by using `easytls-cryptv2-verify.sh  -x|--max-tls-age=0` <br>
     Default age is 1825 days (5 years) <br>
 
 6.  `Custom-Group` <br>
