@@ -17,5 +17,4 @@ In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be th
 
 **Note:** <br>
 The client must use OpenVPN option `--push-peer-info` in order to push the hardware-address. <br>
-This is not fool proof because a suitably skilled client can edit the OpenVPN source code and forge their hardware-address. <br>
-The server side verification script `easytls-cryptv2-client-connect.sh` has not been released yet. <br>
+This is not fool proof because OpenVPN source code is open. <br>
