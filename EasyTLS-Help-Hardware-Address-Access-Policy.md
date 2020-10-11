@@ -28,7 +28,7 @@ writepid /tmp/easytls-srv.pid
 
 * Use `easytls-cryptv2-client-connect.sh` in your server config to verify hardware addresses extracted from the key:<br>
 ```
-client-connect '../easytls-cryptv2-client-connect.sh -v -t=/tmp -r'
+client-connect 'easytls-cryptv2-client-connect.sh -v -t=/tmp -r'
 ```
   `-r` means that clients are required to use `--push-peer-info` and will be disconnected if they do not.<br>
 
