@@ -8,7 +8,7 @@ This script is intended to:
 * Marshal requirements to maintain valid `.inline` status
 
 ## Minimum requirements:
-* Openvpn 2.4
+* Openvpn 2.5
 * Easy-RSA 3.0.7
 
 Supports all "popular" OS:
@@ -18,22 +18,22 @@ Supports all "popular" OS:
 * Simply copy the `easytls` script to your `easyrsa3` working directory.
 
 ## Howto:
-* https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto.txt
+* https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
 
-The following items can also be found in `EasyTLS-Howto.txt` or NEED TO BE ADDED TO IT!
+The following items can also be found in `EasyTLS-Howto-ii.m` or NEED TO BE ADDED TO IT!
 
 ### Using "Cache ID"
-* `easytls` saves the CA-Identity to a text file which `tls-crypt-v2-verify.sh` reads, instead of using `openssl` to extract the CA fingerprint and `sed` to format it.
+* EasyTLS saves the Identity to a text file which `easytls-cryptv2-verify.sh` reads, instead of loading `openssl` to extract the CA fingerprint and `sed` to format it.
 
-* Use: EasyTLS command `save-id` and `tls-crypt-v2-verify.sh` option `--cache-id`.  See respective `help` for usage details.
+* Use: `easytls save-id` and `easytls-cryptv2-verify.sh` option `--cache-id`.  See respective `help` for usage details.
 
   My test showed an almost 1 second improvement running the unit test **a lot**.
 
 ### Using "Preload Cache ID"
-* Load the CA-Identity as a command line parameter when OpenVPN calls `tls-crypt-v2-verify.sh`.
- This eliminates the need to repeatedly `cat` the CA-Identity file.
+* Load the Identity as a command line parameter when OpenVPN calls `easytls-cryptv2-verify.sh`.
+ This eliminates the need to repeatedly `cat` the Identity file.
 
-* Use: `tls-crypt-v2-verify.sh` option `--preload-cache-id`.  See `help` for usage details.
+* Use: `easytls-cryptv2-verify.sh` option `--preload-cache-id=<ID>`.  See `help` for usage details.
 
 
 ### What is CA-Identity ?
