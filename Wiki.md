@@ -1,4 +1,4 @@
-# Welcome to the easy-tls wiki!
+# Welcome to the Easy-TLS wiki!
 
 This script is intended to:
 * Generate OpenVPN specific TLS keys
@@ -20,7 +20,7 @@ Supports all "popular" OS:
 ## Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
 
-The following items can also be found in `EasyTLS-Howto-ii.m` or NEED TO BE ADDED TO IT!
+The following items can also be found in `EasyTLS-Howto-ii.md` or NEED TO BE ADDED TO IT!
 
 ### Using "Cache ID"
 * EasyTLS saves the Identity to a text file which `easytls-cryptv2-verify.sh` reads, instead of loading `openssl` to extract the CA fingerprint and `sed` to format it.
@@ -36,11 +36,11 @@ The following items can also be found in `EasyTLS-Howto-ii.m` or NEED TO BE ADDE
 * Use: `easytls-cryptv2-verify.sh` option `--preload-cache-id=<ID>`.  See `help` for usage details.
 
 
-### What is CA-Identity ?
-* CA-Identity is the CA fingerprint formatted to one contiguous string.
+### What is Identity ?
+* Identity is the CA certificate fingerprint formatted to one contiguous string.
 
   EG:
 
-  `openssl` fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
+  OpenSSL fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
 
-  EasyTLS CA-Identity format: `95DC<..snipped..>03DA`
+  EasyTLS Identity format: `95DC<..snipped..>03DA`
