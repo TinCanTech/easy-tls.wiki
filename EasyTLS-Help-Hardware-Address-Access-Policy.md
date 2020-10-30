@@ -18,9 +18,9 @@ easytls --hw-addr=ab1234567890 --hw-addr=cd0987654321 build-tls-crypt-v2-client 
 
 * Use `easytls-cryptv2-verify.sh` in your server config to extract the key metadata:<br>
 ```
-tls-crypt-v2-verify 'easytls-cryptv2-verify.sh -v -c=./pki1 -g=tincantech --verify-via-index -x=24 --cache-id -t=/tmp --pid-file=/tmp/easytls-srv.pid'
+tls-crypt-v2-verify '/home/tct/easy-rsa/easyrsa3/easytls-cryptv2-verify.sh -v -c=/home/tct/easy-rsa/easyrsa3/pki -g=MY_CUSTOM_GROUP --via-index --pid-file=/etc/openvpn/server.pid --preload-id=HEX...'
 
-writepid /tmp/easytls-srv.pid
+writepid /etc/openvpn/server.pid
 ```
   This script needs access to the server PID.
 
@@ -28,7 +28,7 @@ writepid /tmp/easytls-srv.pid
 
 * Use `easytls-cryptv2-client-connect.sh` in your server config to verify hardware addresses extracted from the key:<br>
 ```
-client-connect 'easytls-cryptv2-client-connect.sh -v -t=/tmp -r'
+client-connect 'easytls-cryptv2-client-connect.sh -v -r'
 ```
   `-r` means that clients are required to use `--push-peer-info` and will be disconnected if they do not.<br>
 
