@@ -12,15 +12,15 @@ The following commands support Sub-Keys:
 
   The new key file will be: `easytls/alice-bob-tls-crypt-v2.key`
 
-* `--sub-key-name=bob inline-tls-crypt-v2`
+* `--sub-key-name=bob inline-tls-crypt-v2 alice`
 
   The new Inline file will be: `easytls/alice-bob.inline`
 
-* `--sub-key-name=bob inline-remove` - TODO
+* `--sub-key-name=bob inline-remove alice` - TODO
 
   This will remove the Inline file: `easytls/alice-bob.inline` and update the inline index.
 
-* `--sub-key-name=bob inline-renew` - TODO
+* `--sub-key-name=bob inline-renew alice` - TODO
 
   This will renew the Inline file: `easytls/alice-bob.inline` and update the inline index.
 
