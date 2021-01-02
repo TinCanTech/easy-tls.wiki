@@ -16,11 +16,11 @@ The following commands support Sub-Keys:
 
   The new Inline file will be: `easytls/alice-bob.inline`
 
-* `--sub-key-name=bob inline-remove alice` - TODO
+* `--sub-key-name=bob inline-remove alice` - **TODO**
 
   This will remove the Inline file: `easytls/alice-bob.inline` and update the inline index.
 
-* `--sub-key-name=bob inline-renew alice` - TODO
+* `--sub-key-name=bob inline-renew alice` - **TODO**
 
   This will renew the Inline file: `easytls/alice-bob.inline` and update the inline index.
 
