@@ -6,7 +6,7 @@ client pushed hardware-address.
 
 hardware-address = MAC address, or what ever ..
 
-## Use
+### Create a TLS-Crypt-V2 key with encrypted hardware addresses:
 
 * Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:
 ```
@@ -15,6 +15,8 @@ easytls --hw-addr=ab1234567890 --hw-addr=cd0987654321 build-tls-crypt-v2-client 
   In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be the client Ethernet and Wifi MAC addresses.  Change the Custom-Group to your preference.<br>
 
 ***
+
+### Verify the TLS-Crypt-V2 metadata from a client key:
 
 * Use `easytls-cryptv2-verify.sh` in your server config to extract the key metadata:<br>
 ```
@@ -25,6 +27,8 @@ writepid /etc/openvpn/server.pid
   This script needs access to the server PID.
 
 ***
+
+## Verify the hardware addresses from the verified TLS-Crypt-V2 client key metadata:
 
 * Use `easytls-cryptv2-client-connect.sh` in your server config to verify hardware addresses extracted from the key:<br>
 ```
