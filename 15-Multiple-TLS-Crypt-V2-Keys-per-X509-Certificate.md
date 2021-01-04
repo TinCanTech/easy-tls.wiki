@@ -46,11 +46,11 @@ The following commands support Sub-Keys:
   |
   |\
   | \
-  |  |-- Server01 Certificate.
+  |  |-- Server Certificate: `server01.crt`
   |   \
   |    \
-  |     |---- TLS-Crypt-V2 Server01 key: `Server01-tls-crypt-v2.key`
-  |     |---- Inline file: `Server01.inline`
+  |     |---- TLS-Crypt-V2 server01 key: `server01-tls-crypt-v2.key`
+  |     |---- Inline file: `server01.inline`
   |
   |\
   | \
@@ -77,7 +77,7 @@ The following commands support Sub-Keys:
   |
   |\
   | \
-  |  |-- Client01 Certificate: `bob.crt`
+  |  |-- Client Certificate: `bob.crt`
   |  |\
   |  | \
   |  |  |---- TLS-Crypt-V2 bob key: `bob-tls-crypt-v2.key`
