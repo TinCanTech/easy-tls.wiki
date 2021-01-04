@@ -4,7 +4,9 @@ A single X509 client certificate can have unlimited TLS-Crypt-V2 client keys to 
 
 Option `--sub-key-name=Name` allows Easy-TLS to manage these unlimited keys.
 
-# Usage
+----
+
+## Usage
 
 The following commands support Sub-Keys:
 
@@ -31,3 +33,8 @@ The following commands support Sub-Keys:
 * `--sub-key-name=bob enable alice`
 
   This will enable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `bob`.
+
+----
+
+## PKI Hierarchy integrated with multiple Sub TLS-Crypt-V2 keys.
+
