@@ -38,3 +38,34 @@ The following commands support Sub-Keys:
 
 ## PKI Hierarchy integrated with multiple Sub TLS-Crypt-V2 keys.
 
+```
+* X509
+|
+ \
+  |- Certificate Authority (CA) Certificate.
+  |
+  |\
+  | \
+  |  |-- Server01 Certificate.
+  |   \
+  |    \
+  |     |---- TLS-Crypt-V2 Server01 key: `Server01-tls-crypt-v2.key`
+  |     |---- Inline file: `Server01.inline`
+  |
+  |\
+  | \
+  |  |-- Client01 Certificate.
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 Client01 key: `Client01-tls-crypt-v2.key`
+  |  |  |---- Inline file: `Client01.inline`
+  |  |
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 Client01 key `--sub-key-name=TEST01`: `Client01-TEST01-tls-crypt-v2.key`
+  |  |  |---- Inline file: `Client01-TEST01.inline`
+  |  |
+  |  |
+  ....
+```
+
