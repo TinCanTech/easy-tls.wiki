@@ -54,18 +54,52 @@ The following commands support Sub-Keys:
   |
   |\
   | \
-  |  |-- Client01 Certificate.
+  |  |-- Client Certificate: `alice.crt`
   |  |\
   |  | \
-  |  |  |---- TLS-Crypt-V2 Client01 key: `Client01-tls-crypt-v2.key`
-  |  |  |---- Inline file: `Client01.inline`
+  |  |  |---- TLS-Crypt-V2 alice key: `alice-tls-crypt-v2.key`
+  |  |  |---- Inline file: `alice.inline`
   |  |
   |  |\
   |  | \
-  |  |  |---- TLS-Crypt-V2 Client01 key `--sub-key-name=TEST01`: `Client01-TEST01-tls-crypt-v2.key`
-  |  |  |---- Inline file: `Client01-TEST01.inline`
+  |  |  |---- TLS-Crypt-V2 alice key `--sub-key-name=WORK`: `alice-WORK-tls-crypt-v2.key`
+  |  |  |---- Inline file: `alice-TEST01.inline`
   |  |
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 alice key `--sub-key-name=LAPTOP`: `alice-LAPTOP-tls-crypt-v2.key`
+  |  |  |---- Inline file: `alice-LAPTOP.inline`
   |  |
-  ....
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 alice key `--sub-key-name=PHONE`: `alice-PHONE-tls-crypt-v2.key`
+  |  |  |---- Inline file: `alice-PHONE.inline`
+  |
+  |\
+  | \
+  |  |-- Client01 Certificate: `bob.crt`
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 bob key: `bob-tls-crypt-v2.key`
+  |  |  |---- Inline file: `bob.inline`
+  |  |
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 bob key `--sub-key-name=HOME`: `bob-HOME-tls-crypt-v2.key`
+  |  |  |---- Inline file: `bob-HOME.inline`
+  |  |
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 bob key `--sub-key-name=LAPTOP`: `bob-LAPTOP-tls-crypt-v2.key`
+  |  |  |---- Inline file: `bob-LAPTOP.inline`
+  |  |
+  |  |\
+  |  | \
+  |  |  |---- TLS-Crypt-V2 bob key `--sub-key-name=PHONE`: `bob-PHONE-tls-crypt-v2.key`
+  |  |  |---- Inline file: `bob-PHONE.inline`
+  |
+  |
+  .
+  .
 ```
 
