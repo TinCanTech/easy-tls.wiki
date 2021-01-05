@@ -10,33 +10,33 @@ Option `--sub-key-name=Name` allows Easy-TLS to manage these unlimited keys.
 
 The following commands support Sub-Keys:
 
-* build-tls-crypt-v2-client<br>
+* _build-tls-crypt-v2-client_<br>
     Example: `--sub-key-name=home build-tls-crypt-v2-client alice`
 
   The new key file will be: `easytls/alice-home-tls-crypt-v2.key`
 
-* inline-tls-crypt-v2<br>
+* _inline-tls-crypt-v2_<br>
     Example: `--sub-key-name=home inline-tls-crypt-v2 alice`
 
   The new Inline file will be: `easytls/alice-home.inline`
 
-* inline-remove<br>
+* _inline-remove_<br>
     Example: `--sub-key-name=home inline-remove alice`
 
   This will remove the Inline file: `easytls/alice-home.inline` and update the inline index.<br>
   (You can manually delete the TLS-Crypt-V2 Key file now)
 
-* inline-renew - **TODO**
+* _inline-renew_ - **TODO**
     Example: `--sub-key-name=home inline-renew alice`
 
   This will renew the Inline file: `easytls/alice-home.inline` and update the inline index.<br>
 
-* disable<br>
+* _disable_<br>
     Example: `--sub-key-name=home disable alice`
 
   This will disable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.
 
-* enable<br>
+* _enable_<br>
     Example: `--sub-key-name=bob enable alice`
 
   This will enable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.
