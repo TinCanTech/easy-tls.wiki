@@ -38,6 +38,60 @@ The following commands support Sub-Keys:
 
 ## PKI Hierarchy integrated with multiple Sub TLS-Crypt-V2 keys.
 
+Root X509 Certificate Authority (CA) Certificate.<br>
+<br>
+**Server Certificate**: `server01.crt`<br>
+
+  * TLS-Crypt-V2 server01 key: `server01-tls-crypt-v2.key`<br>
+    Command: `./easytls build-tls-crypt-v2-server server01`<br>
+  * Inline file: `server01.inline`<br>
+    Command: `./easytls inline-tls-crypt-v2 server01`<br>
+
+**Client Certificate**: `alice.crt`
+
+TLS-Crypt-V2 Default Client key for `alice` X509 Certificate.
+
+  * TLS-Crypt-V2 alice key: `alice-tls-crypt-v2.key`<br>
+    Command: `./easytls build-tls-crypt-v2-client server01 alice`<br>
+  * Inline file: `alice.inline`<br>
+    Command: `./easytls inline-tls-crypt-v2 alice`<br>
+
+TLS-Crypt-V2 Client **Sub-keys** for `alice` X509 Certificate.
+
+  - TLS-Crypt-V2 alice key `--sub-key-name=WORK`: `alice-WORK-tls-crypt-v2.key`<br>
+    Command: `./easytls --sub-key-name=WORK build-tls-crypt-v2-client server01 alice`<br>
+  - Inline file: `alice-WORK.inline`<br>
+    Command: `./easytls --sub-key-name=WORK inline-tls-crypt-v2 alice`<br>
+
+  - TLS-Crypt-V2 alice key `--sub-key-name=LAPTOP`: `alice-LAPTOP-tls-crypt-v2.key`<br>
+    Command: `./easytls --sub-key-name=LAPTOP build-tls-crypt-v2-client server01 alice`<br>
+  - Inline file: `alice-LAPTOP.inline`<br>
+    Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 alice`<br>
+
+**Client Certificate**: `bob.crt`
+
+TLS-Crypt-V2 Default Client key for `bob` X509 Certificate.
+
+  * TLS-Crypt-V2 bob key: `bob-tls-crypt-v2.key`
+    Command: `./easytls build-tls-crypt-v2-client server01 bob`
+  * Inline file: `bob.inline`
+    Command: `./easytls inline-tls-crypt-v2 bob`
+
+TLS-Crypt-V2 Client **Sub-keys** for `bob` X509 Certificate.
+
+  - TLS-Crypt-V2 bob key `--sub-key-name=HOME`: `bob-HOME-tls-crypt-v2.key`
+    Command: `./easytls --sub-key-name=HOME build-tls-crypt-v2-client server01 bob`
+  - Inline file: `bob-HOME.inline`
+    Command: `./easytls --sub-key-name=HOME inline-tls-crypt-v2 bob`
+
+  - TLS-Crypt-V2 bob key `--sub-key-name=LAPTOP`: `bob-LAPTOP-tls-crypt-v2.key`
+    Command: `./easytls --sub-key-name=LAPTOP build-tls-crypt-v2-client server01 bob`
+  - Inline file: `bob-LAPTOP.inline`
+    Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 bob`
+
+
+wiscii-art:
+
 ```
 * X509
 |
@@ -119,4 +173,3 @@ The following commands support Sub-Keys:
   .
   .
 ```
-
