@@ -96,8 +96,9 @@ TLS-Crypt-V2 Client **Sub-keys** for `bob` X509 Certificate.<br>
   - Inline file: `bob-LAPTOP.inline`<br>
     Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 bob`<br>
 
+----
 
-wiscii-art:
+## wiscii art:
 
 ```
 * X509
