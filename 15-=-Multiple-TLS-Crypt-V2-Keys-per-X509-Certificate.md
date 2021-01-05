@@ -25,7 +25,7 @@ The following commands support Sub-Keys:
 * _inline-tls-crypt-v2_<br>
     Example: `--sub-key-name=home inline-tls-crypt-v2 alice`
 
-  The new Inline file will be: `easytls/alice-home.inline`
+  The new Inline file will be: `easytls/alice-home.inline` and update the inline index.<br>
 
 * _inline-remove_<br>
     Example: `--sub-key-name=home inline-remove alice`<br>
