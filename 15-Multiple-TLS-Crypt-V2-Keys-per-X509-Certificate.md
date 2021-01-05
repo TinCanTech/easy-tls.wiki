@@ -5,8 +5,8 @@ to chose from to connect to a specific server.
 
 Option `--sub-key-name=Name` allows Easy-TLS to manage these unlimited keys.
 
-You do not need a TLS-Crypt-V2 `--sub-key-name` to use all EasyTLS features.
-Only use `--sub-key-name` to manage Extra TLS-Crypt-V2 Client keys.
+You do not need a TLS-Crypt-V2 `--sub-key-name` to use all EasyTLS features.<br>
+Only use `--sub-key-name` to manage Extra TLS-Crypt-V2 Client keys.<br>
 
 Every server and client can be given a unique TLS-Crypt-V2 key without using `--sub-key-name`.<br>
 The only reason to use `--sub-key-name` is if you have trouble with DPI firewalls blocking you.<br>
