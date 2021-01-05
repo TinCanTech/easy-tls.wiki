@@ -21,25 +21,25 @@ The following commands support Sub-Keys:
   The new Inline file will be: `easytls/alice-home.inline`
 
 * _inline-remove_<br>
-    Example: `--sub-key-name=home inline-remove alice`
+    Example: `--sub-key-name=home inline-remove alice`<br>
 
   This will remove the Inline file: `easytls/alice-home.inline` and update the inline index.<br>
-  (You can manually delete the TLS-Crypt-V2 Key file now)
+  (You can manually delete the TLS-Crypt-V2 Key file now)<br>
 
-* _inline-renew_ - **TODO**
-    Example: `--sub-key-name=home inline-renew alice`
+* _inline-renew_ - **TODO**<br>
+    Example: `--sub-key-name=home inline-renew alice`<br>
 
   This will renew the Inline file: `easytls/alice-home.inline` and update the inline index.<br>
 
 * _disable_<br>
-    Example: `--sub-key-name=home disable alice`
+    Example: `--sub-key-name=home disable alice`<br>
 
-  This will disable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.
+  This will disable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.<br>
 
 * _enable_<br>
-    Example: `--sub-key-name=bob enable alice`
+    Example: `--sub-key-name=bob enable alice`<br>
 
-  This will enable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.
+  This will enable the client: X509 Certificate `alice` with TLS-Crypt-V2 key `home`.<br>
 
 ----
 
