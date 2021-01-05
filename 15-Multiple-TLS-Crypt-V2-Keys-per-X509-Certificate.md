@@ -75,26 +75,26 @@ TLS-Crypt-V2 Client **Sub-keys** for `alice` X509 Certificate.
   - Inline file: `alice-LAPTOP.inline`<br>
     Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 alice`<br>
 
-**Client Certificate**: `bob.crt`
+**Client Certificate**: `bob.crt`<br>
 
-TLS-Crypt-V2 Default Client key for `bob` X509 Certificate.
+TLS-Crypt-V2 Default Client key for `bob` X509 Certificate.<br>
 
-  * TLS-Crypt-V2 bob key: `bob-tls-crypt-v2.key`
-    Command: `./easytls build-tls-crypt-v2-client server01 bob`
-  * Inline file: `bob.inline`
-    Command: `./easytls inline-tls-crypt-v2 bob`
+  * TLS-Crypt-V2 bob key: `bob-tls-crypt-v2.key`<br>
+    Command: `./easytls build-tls-crypt-v2-client server01 bob`<br>
+  * Inline file: `bob.inline`<br>
+    Command: `./easytls inline-tls-crypt-v2 bob`<br>
 
-TLS-Crypt-V2 Client **Sub-keys** for `bob` X509 Certificate.
+TLS-Crypt-V2 Client **Sub-keys** for `bob` X509 Certificate.<br>
 
-  - TLS-Crypt-V2 bob key `--sub-key-name=HOME`: `bob-HOME-tls-crypt-v2.key`
-    Command: `./easytls --sub-key-name=HOME build-tls-crypt-v2-client server01 bob`
-  - Inline file: `bob-HOME.inline`
-    Command: `./easytls --sub-key-name=HOME inline-tls-crypt-v2 bob`
+  - TLS-Crypt-V2 bob key `--sub-key-name=HOME`: `bob-HOME-tls-crypt-v2.key`<br>
+    Command: `./easytls --sub-key-name=HOME build-tls-crypt-v2-client server01 bob`<br>
+  - Inline file: `bob-HOME.inline`<br>
+    Command: `./easytls --sub-key-name=HOME inline-tls-crypt-v2 bob`<br>
 
-  - TLS-Crypt-V2 bob key `--sub-key-name=LAPTOP`: `bob-LAPTOP-tls-crypt-v2.key`
-    Command: `./easytls --sub-key-name=LAPTOP build-tls-crypt-v2-client server01 bob`
-  - Inline file: `bob-LAPTOP.inline`
-    Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 bob`
+  - TLS-Crypt-V2 bob key `--sub-key-name=LAPTOP`: `bob-LAPTOP-tls-crypt-v2.key`<br>
+    Command: `./easytls --sub-key-name=LAPTOP build-tls-crypt-v2-client server01 bob`<br>
+  - Inline file: `bob-LAPTOP.inline`<br>
+    Command: `./easytls --sub-key-name=LAPTOP inline-tls-crypt-v2 bob`<br>
 
 
 wiscii-art:
