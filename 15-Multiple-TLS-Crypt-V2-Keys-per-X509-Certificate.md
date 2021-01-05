@@ -1,7 +1,7 @@
 # Details
 
-A single X509 client certificate can have unlimited TLS-Crypt-V2 client keys<br>
-to chose from to connect to a specific server.
+A single X509 client certificate can have unlimited TLS-Crypt-V2 client keys to chose from<br>
+to connect to a specific server.
 
 Option `--sub-key-name=Name` allows Easy-TLS to manage these unlimited keys.
 
