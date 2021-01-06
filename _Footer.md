@@ -1,1 +1,1 @@
-I don't use this page but I can no longer delete it.
+I wish Microsoft did not own github
