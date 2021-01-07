@@ -1,1 +1,1 @@
-I wish Microsoft did not own github
+I wish Microsoft did not own github -- Corona Virus is a Financial product and you got screwed.
