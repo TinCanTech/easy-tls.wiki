@@ -1,6 +1,7 @@
 # Configuration.
 
 Use `./easytls config` to see your configuration.
+
 Default:
 ```
 ca.id = 
