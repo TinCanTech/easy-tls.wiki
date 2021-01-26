@@ -1,1 +1,0 @@
-Corona Virus is a Financial product and you got screwed 
