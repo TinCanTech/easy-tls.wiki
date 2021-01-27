@@ -6,6 +6,12 @@ client pushed hardware-address.
 
 hardware-address = MAC address, or what ever ..
 
+### Interactive commands:
+
+* Use `easytls build` to build a TLS key using the interactive menus.
+
+* Use `easytls inline` to inline a TLS key using the interactive menus.
+
 ### Create a TLS-Crypt-V2 key with encrypted hardware addresses:
 
 * Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:
