@@ -17,9 +17,9 @@ The only reason to use `--sub-key-name` is if you have trouble with DPI firewall
 
 The following commands support Sub-Keys:
 
-* _Interactive **build**_
+* _Interactive **build**_ - Example: `build`
 
-* _Interactive **inline**_
+* _Interactive **inline**_ - Example: `inline`
 
 * _build-tls-crypt-v2-client_<br>
     Example: `--sub-key-name=home build-tls-crypt-v2-client alice`
