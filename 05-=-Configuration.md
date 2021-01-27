@@ -13,6 +13,6 @@ custom.openvpn =
 
 To set your **CA-ID** use `./easytls save-id`
 
-Note: `easytls` will attempt to save your CA-ID during `init-tls`.
+Note: `easytls` will attempt to save your CA-ID during `init-tls`. Once CA-ID is set it cannot be changed.
 
 To set `auto-check = off` use: `./easytls config auto.check off`
