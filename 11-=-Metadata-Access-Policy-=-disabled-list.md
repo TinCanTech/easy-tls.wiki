@@ -1,3 +1,3 @@
 todo
 
-Note: The Easy-TLS `disabled-list` disables a client based on the X509 certificate, which means it disables **all** Client TLS-Crypt-V2 keys created for the same client `common-name`.  The `disabled-list` is not currently `--sub-key-name` aware.
+Note: The Easy-TLS `disabled-list` disables a client based on the X509 certificate, which means it disables **all** Client TLS-Crypt-V2 keys created for the same client `common-name`.  The `disabled-list` is **not** currently `--sub-key-name` aware.
