@@ -11,6 +11,8 @@ inline.metadata = on
 custom.openvpn = 
 ```
 
-To set you **CA-ID** use `./easytls save-id`
+To set your **CA-ID** use `./easytls save-id`
 
-To set `auto-check=off` use `./easytls config auto.check off`
+Note: `easytls` will attempt to save your CA-ID during `init-tls`.
+
+To set `auto-check = off` use: `./easytls config auto.check off`
