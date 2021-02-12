@@ -8,6 +8,7 @@ ca.id =
 custom.group = 
 auto.check = on
 inline.metadata = on
+inline.hardware = off
 custom.openvpn = 
 ```
 
