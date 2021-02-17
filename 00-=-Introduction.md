@@ -20,7 +20,17 @@ Supports all "popular" OS:
 ## Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
 
-The following items can also be found in `EasyTLS-Howto-ii.md` or NEED TO BE ADDED TO IT!
+## Usage:
+* Start like this:
+  Download `easytls` to your Easy-RSA working directory<br>
+  Use the following:<br>
+  `./easytls init-tls`<br>
+  `./easytls build`<br>
+  `./easytls inline`<br>
+  `./easytls remove`<br>
+  `./easytls help`<br>
+
+### The following items can also be found in `EasyTLS-Howto-ii.md` or NEED TO BE ADDED TO IT!
 
 ### Using "Cache ID"
 * EasyTLS saves the Identity to a text file which `easytls-cryptv2-verify.sh` reads, instead of loading `openssl` to extract the CA fingerprint and `sed` to format it.
