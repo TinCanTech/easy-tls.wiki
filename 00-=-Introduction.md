@@ -15,7 +15,9 @@ Supports all "popular" OS:
 * Minimum requirement: All code must be compatible with EasyRSA3 for Windows.
 
 ## Installation:
-* Simply copy the `easytls` script to your `easyrsa3` working directory.
+* Simply copy the `easytls` script to your `easyrsa3` working directory.<br>
+* Windows users must start Easy-RSA using `EasyRSA-Start.bat` to start the shell<br>
+  and then use `./easytls` in the same way you would use `./easyrsa`.
 
 ## Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
