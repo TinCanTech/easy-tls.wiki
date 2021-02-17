@@ -1,3 +1,5 @@
+This page is out of date.
+
 # Metadata access policy details
 EasyTLS TLS-Crypt-V2 `metadata` honours the intent as detailed [here, by syzzer](https://github.com/OpenVPN/openvpn/blob/master/doc/tls-crypt-v2.txt).
 
