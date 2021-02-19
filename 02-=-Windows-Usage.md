@@ -5,4 +5,8 @@
 * Use `EasyRSA-Start.bat` to start the shell and then use `./easytls` from the prompt.
 
 * Using the Server Verify and Client-Connect scripts also requires the Easy-RSA shell.<br>
-  I am working on providing a modified shell to run these scripts by a live OpenVPN Server.<br>
+
+  Here is a working example of `easytls-cryptv2-verify.sh` for Windblows..<br>
+  https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.bat<br>
+
+  Please see the REMarks in the batch file for instructions.
