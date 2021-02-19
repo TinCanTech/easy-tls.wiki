@@ -11,14 +11,16 @@
 
   Please see the REMarks in the batch file for instructions.
 
-* **Verify**: This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
+* **Verify**<br>
+  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
 
   `sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech >> %LOG_FILE% 2>&1`<br>
 
   `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
   `-g=tincantech` MUST use your Custom-Group.<br>
 
-* **Client Connect**: This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
+* **Client Connect**<br>
+  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
 
   `sh.exe easytls-cryptv2-client-connect.sh -v -t=/tmp -r >> %LOG_FILE% 2>&1`<br>
 
