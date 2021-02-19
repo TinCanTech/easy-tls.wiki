@@ -10,3 +10,8 @@
   https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.bat<br>
 
   Please see the REMarks in the batch file for instructions.
+
+* Essentially, this line MUST be edited in your OpenVPN Server config file:<br>
+  `sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech >> %LOG_FILE% 2>&1`<br>
+  `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
+  `-g=tincantech` MUST use your Custom-Group.
