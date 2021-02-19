@@ -1,10 +1,14 @@
 # Hardware address access policy details
 
-Save your client hardware-address into the client key-metadata and 
-then have the server verify the client key hardware-address to the 
-client pushed hardware-address.
+Save your client hardware-address into the client key-metadata and<br>
+then have the server verify the client key hardware-address to the<br>
+client pushed hardware-address.<br>
 
-hardware-address = MAC address, or what ever ..
+hardware-address = MAC address<br>
+
+**Note**: This system employed here is vulnerable to X509 certificate serial number collisions.<br>
+If an X509 client with multiple TLS-keys tries to connect from two different locations with two<br>
+different TLS-keys, at the same time, then the result will be unpredictable.
 
 ### Interactive commands:
 
