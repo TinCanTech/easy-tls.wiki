@@ -6,7 +6,7 @@ client pushed hardware-address.<br>
 
 hardware-address = MAC address<br>
 
-**Note**: This system employed here is vulnerable to X509 certificate serial number collisions.<br>
+**Note**: The system employed here is vulnerable to X509 certificate serial number collisions.<br>
 If an X509 client with multiple TLS-keys tries to connect from two different locations with two<br>
 different TLS-keys, at the same time, then the result will be unpredictable.
 
