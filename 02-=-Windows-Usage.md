@@ -16,7 +16,7 @@
 
 * **Verify**<br>
 
-  Add these line(s) to your OpenVPN Server config file:
+  * Add these line(s) to your OpenVPN Server config file:
   ```
   tls-crypt-v2-verify /path/to/easytls-cryptv2-verify.bat
   writepid /tmp/easytls-server.pid
@@ -24,7 +24,7 @@
   `/tmp` MUST point to your chosen temporary directory.<br>
   `/easytls-server.pid` is the default file name which Easy-TLS uses.<br>
 
-  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
+  * This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
   ```
   sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech -t=/tmp >> %LOG_FILE% 2>&1`
   ```
@@ -35,12 +35,12 @@
 
 * **Client Connect**<br>
 
-  Add these line(s) to your OpenVPN Server config file:
+  * Add these line(s) to your OpenVPN Server config file:
   ```
   client-connect /path/to/easytls-cryptv2-client-connect.bat
   ```
 
-  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
+  * This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
   ```
   sh.exe easytls-cryptv2-client-connect.sh -v -r -t=/tmp >> %LOG_FILE% 2>&1`
   ```
