@@ -12,7 +12,7 @@ different TLS-keys, at the same time, then the result will be unpredictable.
 
 **Important Caveat**:<br>
 
-* The client **cannot** fake the hardware-addresses that this TLS-key is expected to connect from.
+* The client **cannot** change the hardware-addresses that this TLS-key is expected to connect from.
 
 ### Interactive commands:
 
