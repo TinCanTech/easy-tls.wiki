@@ -36,27 +36,3 @@ Supports all "popular" OS:
   `./easytls remove`<br>
   `./easytls help`<br>
 
-### The following items can also be found in `EasyTLS-Howto-ii.md` or NEED TO BE ADDED TO IT!
-
-### Using "Cache ID"
-* EasyTLS saves the Identity to a text file which `easytls-cryptv2-verify.sh` reads, instead of loading `openssl` to extract the CA fingerprint and `sed` to format it.
-
-* Use: `easytls save-id` and `easytls-cryptv2-verify.sh` option `--cache-id`.  See respective `help` for usage details.
-
-  My test showed an almost 1 second improvement running the unit test **a lot**.
-
-### Using "Preload Cache ID"
-* Load the Identity as a command line parameter when OpenVPN calls `easytls-cryptv2-verify.sh`.
- This eliminates the need to repeatedly `cat` the Identity file.
-
-* Use: `easytls-cryptv2-verify.sh` option `--preload-cache-id=<ID>`.  See `help` for usage details.
-
-
-### What is Identity ?
-* Identity is the CA certificate fingerprint formatted to one contiguous string.
-
-  EG:
-
-  OpenSSL fingerprint output: `SHA1 Fingerprint=95:DC:<..snipped..>:03:DA`
-
-  EasyTLS Identity format: `95DC<..snipped..>03DA`
