@@ -9,19 +9,31 @@
   Here is a working example of `easytls-cryptv2-verify.sh` for Windblows..<br>
   https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.bat<br>
 
+  Here is a working example of `easytls-cryptv2-client-connect.sh` for Windblows..<br>
+  https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-client-connect.bat<br>
+
   Please see the REMarks in the batch file for instructions.
 
 * **Verify**<br>
-  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
 
-  `sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech >> %LOG_FILE% 2>&1`<br>
+  Add these line(s) to your OpenVPN Server config file:
+  ```
+  tls-crypt-v2-verify /path/to/easytls-cryptv2-verify.bat
+  writepid /tmp/easytls-server.pid
+  ```
+
+  This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
+  ```
+  sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech -t=/tmp >> %LOG_FILE% 2>&1`
+  ```
 
   `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
   `-g=tincantech` MUST use your Custom-Group.<br>
 
 * **Client Connect**<br>
   This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
-
-  `sh.exe easytls-cryptv2-client-connect.sh -v -t=/tmp -r >> %LOG_FILE% 2>&1`<br>
+  ```
+  sh.exe easytls-cryptv2-client-connect.sh -v -r -t=/tmp >> %LOG_FILE% 2>&1`
+  ```
 
   `-t=/tmp` MUST point to your chosen temporary directory.
