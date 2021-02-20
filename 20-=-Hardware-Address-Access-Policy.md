@@ -24,7 +24,7 @@ different TLS-keys, at the same time, then the result will be unpredictable.
 
 * Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:
 ```
-easytls -custom-group=tincantech build-tls-crypt-v2-client server-01 client-05 ab1234567890 cd0987654321
+easytls --custom-group=tincantech build-tls-crypt-v2-client server-01 client-05 ab1234567890 cd0987654321
 ```
   In the example above `ab1234567890 cd0987654321` could be the client Ethernet and Wifi MAC addresses.<br>
   Change the Custom-Group to your preference.<br>
