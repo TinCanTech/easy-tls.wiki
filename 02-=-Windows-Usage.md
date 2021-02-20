@@ -14,6 +14,8 @@
 
   Please see the REMarks in the batch file for instructions.
 
+***
+
 * **Verify**<br>
 
   * Add these line(s) to your OpenVPN Server config file:
@@ -32,6 +34,8 @@
   `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
   `-g=tincantech` MUST use your Custom-Group.<br>
   `-t=/tmp` MUST point to your chosen temporary directory.
+
+***
 
 * **Client Connect**<br>
 
