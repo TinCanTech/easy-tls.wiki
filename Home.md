@@ -6,3 +6,4 @@
 * https://github.com/TinCanTech/easy-tls/wiki/15-=-Multiple-TLS-Crypt-V2-Keys-per-X509-Certificate
 * https://github.com/TinCanTech/easy-tls/wiki/20-=-Hardware-Address-Access-Policy
 * https://github.com/TinCanTech/easy-tls/wiki/25-=-X509-checks-which-can-be-performed-during-TLS-verification-phase
+* https://github.com/TinCanTech/easy-tls/wiki/30-=-debugging-tools
