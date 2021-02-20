@@ -1,0 +1,1 @@
+You can find sample server and client scripts to test Easy-TLS using OpenVPN in the debug sub-directory.
