@@ -28,7 +28,7 @@
 
   * This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
   ```
-  sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech -t=/tmp >> %LOG_FILE% 2>&1`
+  sh.exe easytls-cryptv2-verify.sh -v -c=et-tdir1 -g=tincantech -t=/tmp >> %LOG_FILE% 2>&1
   ```
 
   `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
@@ -46,7 +46,7 @@
 
   * This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
   ```
-  sh.exe easytls-cryptv2-client-connect.sh -v -r -t=/tmp >> %LOG_FILE% 2>&1`
+  sh.exe easytls-cryptv2-client-connect.sh -v -r -t=/tmp >> %LOG_FILE% 2>&1
   ```
 
   `-t=/tmp` MUST point to your chosen temporary directory.
