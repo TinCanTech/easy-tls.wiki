@@ -29,8 +29,15 @@
 
   `-c=et-tdir1` MUST point to your working Easy-RSA PKI.<br>
   `-g=tincantech` MUST use your Custom-Group.<br>
+  `-t=/tmp` MUST point to your chosen temporary directory.
 
 * **Client Connect**<br>
+
+  Add these line(s) to your OpenVPN Server config file:
+  ```
+  client-connect /path/to/easytls-cryptv2-client-connect.bat
+  ```
+
   This line MUST be edited in your OpenVPN Server `easytls-cryptv2-client-connect.bat` file:<br>
   ```
   sh.exe easytls-cryptv2-client-connect.sh -v -r -t=/tmp >> %LOG_FILE% 2>&1`
