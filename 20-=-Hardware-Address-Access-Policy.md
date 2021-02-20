@@ -24,9 +24,10 @@ different TLS-keys, at the same time, then the result will be unpredictable.
 
 * Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:
 ```
-easytls --hw-addr=ab1234567890 --hw-addr=cd0987654321 build-tls-crypt-v2-client server-01 client-05 tincantech
+easytls -custom-group=tincantech build-tls-crypt-v2-client server-01 client-05 ab1234567890 cd0987654321
 ```
-  In the example above `--hw-addr=ab1234567890 --hw-addr=cd0987654321` could be the client Ethernet and Wifi MAC addresses.  Change the Custom-Group to your preference.<br>
+  In the example above `ab1234567890 cd0987654321` could be the client Ethernet and Wifi MAC addresses.<br>
+  Change the Custom-Group to your preference.<br>
 
 ***
 
@@ -34,7 +35,7 @@ easytls --hw-addr=ab1234567890 --hw-addr=cd0987654321 build-tls-crypt-v2-client 
 
 * Use `easytls-cryptv2-verify.sh` in your server config to extract the key metadata:<br>
 ```
-tls-crypt-v2-verify '/home/tct/easy-rsa/easyrsa3/easytls-cryptv2-verify.sh -v -c=/home/tct/easy-rsa/easyrsa3/pki -g=MY_CUSTOM_GROUP --via-index --pid-file=/etc/openvpn/server.pid --preload-id=HEX...'
+tls-crypt-v2-verify '/home/tct/easy-rsa/easyrsa3/easytls-cryptv2-verify.sh -v -c=/home/tct/easy-rsa/easyrsa3/pki -g=MY_CUSTOM_GROUP  --pid-file=/etc/openvpn/server.pid'
 
 writepid /etc/openvpn/server.pid
 ```
