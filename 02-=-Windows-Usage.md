@@ -21,6 +21,8 @@
   tls-crypt-v2-verify /path/to/easytls-cryptv2-verify.bat
   writepid /tmp/easytls-server.pid
   ```
+  `/tmp` MUST point to your chosen temporary directory.<br>
+  `/easytls-server.pid` is the default file name which Easy-TLS uses.<br>
 
   This line MUST be edited in your OpenVPN Server `easytls-cryptv2-verify.bat` file:<br>
   ```
