@@ -20,8 +20,8 @@ Supports all "popular" OS:
   and then use `./easytls` in the same way you would use `./easyrsa`.
 * If you have installed Easy-RSA from an official install package then you can <br>
   use `git` to `clone` Easy-TLS directly into your Easy-RSA installation.<br>
-  While this is useful for testing, once Easy-TLS has been officially released<br>
-  It will **not** be advisable to install using `git clone`.
+  **NOTICE**: While this is useful for testing, once Easy-TLS has been officially released<br>
+  it will **not** be advisable to install using `git clone`.
 
 ## Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
