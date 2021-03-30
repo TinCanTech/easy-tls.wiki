@@ -34,5 +34,6 @@ Supports all "popular" OS:
   `./easytls build`<br>
   `./easytls inline`<br>
   `./easytls remove`<br>
+  `./easytls scripts`<br>
   `./easytls help`<br>
 
