@@ -11,9 +11,9 @@ hardware-address = MAC-address = OpenVPN variable IV_HWADDR<br>
 
 * Use `easytls inline` to inline a TLS key using the interactive menus.
 
-### Create a TLS-Crypt-V2 key with encrypted hardware addresses:
+* Use `easytls script` to create a configuration file for your server using the interactive menus.
 
-* Use `easytls` to create your client TLS-Crypt-V2 key with optional hardware addresses:
+### Command to build a TLS-Crypt-V2 key with encrypted hardware addresses:
 ```
 easytls --custom-group=MY_CUSTOM_GROUP build-tls-crypt-v2-client server-01 client-05 ab1234567890 cd0987654321
 ```
@@ -38,8 +38,9 @@ writepid /etc/openvpn/server.pid
 
 * Use `easytls-cryptv2-client-connect.sh` in your server config to verify hardware addresses extracted from the key:<br>
 ```
-client-connect 'easytls-cryptv2-client-connect.sh -v -a|p|k'
+client-connect 'easytls-cryptv2-client-connect.sh -v -a|p|k -t=/home/tct/easy-rsa/easyrsa3/pki'
 ```
+  `-t` - The temporary directory where `easytls-cryptv2-verify.sh` writes the hardware address file.<br>
   `-a` - Clients can connect even if they do not use `--push-peer-info`<br>
   `-p` - Clients are required to use `--push-peer-info` and will be disconnected if they do not.<br>
   `-k` - Client key must have an encrypted hardware address and must use `--push-peer-info`<br>
