@@ -12,7 +12,7 @@
 
 * Use `easytls script` interactive menu to write a configuration file for your server.<br>
 
-  Here is a working example of `easytls-cryptv2-verify.sh` for Windblows..<br>
+  Here is a working example of `easytls-cryptv2-verify.sh` for Windows..<br>
   https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.bat<br>
 
   Here is a working example of `easytls-cryptv2-client-connect.sh` for Windows..<br>
