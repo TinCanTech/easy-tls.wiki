@@ -26,11 +26,12 @@ easytls --custom-group=MY_CUSTOM_GROUP build-tls-crypt-v2-client server-01 clien
 
 * Use `easytls-cryptv2-verify.sh` in your server config to extract the key metadata:<br>
 ```
-tls-crypt-v2-verify '/home/tct/easy-rsa/easyrsa3/easytls-cryptv2-verify.sh -v -c=/home/tct/easy-rsa/easyrsa3/pki -g=MY_CUSTOM_GROUP --pid-file=/etc/openvpn/server.pid'
+tls-crypt-v2-verify '/home/tct/easy-rsa/easyrsa3/easytls-cryptv2-verify.sh -v -c=/home/tct/easy-rsa/easyrsa3/pki -g=MY_CUSTOM_GROUP --pid-file=/etc/openvpn/server.pid -t=/home/tct/temp'
 
 writepid /etc/openvpn/server.pid
 ```
-  This script needs access to the server PID.
+  This script needs access to the server PID, which is only available via a PID file.
+  `-t` - The temporary directory where `easytls-cryptv2-verify.sh` writes the hardware address file.<br>
 
 ***
 
@@ -38,7 +39,7 @@ writepid /etc/openvpn/server.pid
 
 * Use `easytls-cryptv2-client-connect.sh` in your server config to verify hardware addresses extracted from the key:<br>
 ```
-client-connect 'easytls-cryptv2-client-connect.sh -v -a|p|k -t=/home/tct/easy-rsa/easyrsa3/pki'
+client-connect 'easytls-cryptv2-client-connect.sh -v -a|p|k -t=/home/tct/temp'
 ```
   `-t` - The temporary directory where `easytls-cryptv2-verify.sh` writes the hardware address file.<br>
   `-a` - Clients can connect even if they do not use `--push-peer-info`<br>
