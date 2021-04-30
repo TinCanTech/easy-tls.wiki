@@ -2,6 +2,9 @@
 
 * You must install Easy-RSA v3 which provides the shell to run all the scripts.
 
+* `easytls` does NOT support any `PATH` with spaces '` `' in it.<br>
+  You MUST copy Easy-RSA directory to tour `HOME` directory and install`easytls` there.
+
 * Use `EasyRSA-Start.bat` to start the shell and then use `./easytls` from the prompt.
 
 * Use Easy-TLS interactive menus.
