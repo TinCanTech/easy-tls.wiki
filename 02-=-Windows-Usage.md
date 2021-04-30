@@ -3,7 +3,7 @@
 * You MUST install **Easy-RSA v3** and **OpenVPN** which provide the shell to run all the scripts.
 
 * `easytls` does NOT support any `PATH` with spaces '` `' in it.<br>
-  You MUST copy Easy-RSA directory to tour `HOME` directory and install`easytls` there.
+  You MUST copy Easy-RSA directory to your `HOME` directory and install`easytls` there.
 
 * Use `EasyRSA-Start.bat` to start the shell and then use `./easytls` from the prompt.
 
