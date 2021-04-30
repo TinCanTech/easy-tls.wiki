@@ -1,6 +1,6 @@
 # Using Easy-TLS in Windows
 
-* You must install Easy-RSA v3 and OpenVPN which provides the shell to run all the scripts.
+* You MUST install **Easy-RSA v3** and **OpenVPN** which provide the shell to run all the scripts.
 
 * `easytls` does NOT support any `PATH` with spaces '` `' in it.<br>
   You MUST copy Easy-RSA directory to tour `HOME` directory and install`easytls` there.
