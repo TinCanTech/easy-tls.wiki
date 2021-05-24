@@ -15,6 +15,7 @@ Easy-TLS can be run in No CA Mode which also no longer requires a CA and full PK
   Create self signed client certificates: `./easypfp -uc your-client-name`<br>
 - Download the complete file list for Easy-TLS into your Easy-RSA3 working directory.<br>
   Initialise Easy-TLS in No CA mode: `./easytls init-tls no-ca`<br>
+  Set your `CUSTOM_GROUP`: `./easytls config custom.group your-custom-group`<br>
   Build TLS-Crypt-V2 Server key: `./easytls build-tls-crypt-v2-server your-server-name`<br>
   Build TLS-Crypt-V2 Client keys: `./easytls build-tls-crypt-v2-client your-server-name your-client-name`<br>
   Optionally, you can add MAC hardware address to the client keys.  Sub-keys are also supported.
