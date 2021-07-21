@@ -1,0 +1,16 @@
+# Easy-TLS temporary directory
+The temporary directory is used by Easy-TLS server scripts to share TLS-Crypt-V2 key metadata <br>
+from `easytls-cryptv2-verify.sh` to `easytls-verify.sh` and `easytls-client-connect.sh`.
+
+Recommended settings are: <br>
+* Linux using `systemd` <br>
+  Use `/tmp` which is protected by `systemd` `PrivateTmp=true` <br>
+  Configure: `./easytls config tmp.dir=/tmp` (This is set by default) <br>
+
+* Linux using `sysV` <br>
+  Use `/var/tmp` (Any subdirectory of `/var` is suitable) <br>
+  Configure: `./easytls config tmp.dir=/var/tmp` <br>
+  This directory must be created by root: `sudo mkdir /var/tmp` <br>
+
+* Windows <br>
+  Use `C:\Windows\Temp` (This is set by default, any directory is suitable) <br>
