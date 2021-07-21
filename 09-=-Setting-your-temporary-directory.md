@@ -5,11 +5,11 @@ from `easytls-cryptv2-verify.sh` to `easytls-verify.sh` and `easytls-client-conn
 Recommended settings are: <br>
 * Linux using `systemd` <br>
   Use `/tmp` which is protected by `systemd` `PrivateTmp=true` <br>
-  Configure: `./easytls config tmp.dir=/tmp` (This is set by default) <br>
+  Configure: `./easytls config tmp.dir /tmp` (This is set by default) <br>
 
 * Linux using `sysV` <br>
   Use `/var/tmp` (Any subdirectory of `/var` is suitable) <br>
-  Configure: `./easytls config tmp.dir=/var/tmp` <br>
+  Configure: `./easytls config tmp.dir /var/tmp` <br>
   This directory must be created by root: `sudo mkdir /var/tmp` <br>
 
 * Windows <br>
