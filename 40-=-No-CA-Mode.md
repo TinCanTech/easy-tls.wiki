@@ -4,13 +4,13 @@ OpenVPN can run in Peer-Fingerprint mode which means that it does not require a 
 Easy-TLS can be run in No CA Mode which also no longer requires a CA and full PKI.
 
 ## Requirements
-- Easy-RSA3: Required only for initialisation - https://github.com/OpenVPN/easy-rsa
-- Easy-TLS: Required for building TLS-Crypt-V2 keys - https://github.com/TinCanTech/easy-tls<br>
+- ~Easy-RSA3: Required only for initialisation - https://github.com/OpenVPN/easy-rsa~
+- Easy-TLS: Required for building TLS keys - https://github.com/TinCanTech/easy-tls<br>
   And generating self-signed certificates. <br>
 
 ## Setup
-- Install Easy-RSA3 first and initialise: `./easyrsa init-pki`
-- Download the complete file list for Easy-TLS into your Easy-RSA3 working directory.<br>
+- ~Install Easy-RSA3 first and initialise: `./easyrsa init-pki`~
+- Download the complete file list for Easy-TLS into your working directory.<br>
   Initialise Easy-TLS in No CA mode: `./easytls init-tls no-ca`<br>
 
 ## Using No-CA mode
@@ -18,6 +18,10 @@ Easy-TLS can be run in No CA Mode which also no longer requires a CA and full PK
   `./easytls self-sign-server your-server-name` (Abbreviation: `sss`)<br>
 - Create self signed client certificates:<br>
   `./easytls self-sign-client your-client-name` (Abbreviation: `ssc`)<br>
+  Use `-r|--ss-peer-fingerprint=<Server_commonName>` to enable automatic sharing of fingerprints.<br>
+  The client fingerprint is added to a list in the server inline file<br>
+  and the server fingerprint is added to the client inline file.<br>
+  Example: `./easytls -r=server01 ssc client01`
 - Set your `CUSTOM_GROUP`:<br>
   `./easytls config custom.group your-custom-group`<br>
 - Build TLS-Crypt-V2 Server key:<br>
@@ -34,16 +38,16 @@ Easy-TLS can be run in No CA Mode which also no longer requires a CA and full PK
 - Server configuration file:
   ```
   <peer-fingerprint>
-  # Client 01
+  # Peer-Client client01
   1D:72:07:57:5B:E1:0C:90:01:63:D3:96:88:90:7C:F9:B5:A7:4D:AE:84:EE:A8:80:89:94:DD:EA:1E:4D:F2:C8
-  # Client 02
+  # Peer-Client client02
   CC:74:E3:40:B6:DF:6F:32:BD:38:20:19:5C:56:01:1C:C5:A6:E6:F3:C1:BA:E4:57:BB:0B:64:B8:43:FB:1B:F5
   </peer-fingerprint>
   ```
 - Client configuration file:
   ```
   <peer-fingerprint>
-  # Server 01
+  # Peer-Server server01
   9B:2C:CA:27:4E:18:B7:81:9F:8C:3F:7F:B0:82:B2:AE:E1:B6:87:68:B9:65:51:0D:3C:F4:D7:19:06:CF:C3:96
   </peer-fingerprint>
   ```
