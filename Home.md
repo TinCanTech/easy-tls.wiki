@@ -1,8 +1,8 @@
 # Welcome to the Easy-TLS wiki
 
-[**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
+## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
-[**Quick start guide**](https://github.com/TinCanTech/easy-tls/wiki/01-=-Quick-Start)
+### [**Quick start guide**](https://github.com/TinCanTech/easy-tls/wiki/01-=-Quick-Start)
 - [**Quick start for Client only**](https://github.com/TinCanTech/easy-tls/wiki/02-=-Quick-Start)
 - [**Quick start for Server only**](https://github.com/TinCanTech/easy-tls/wiki/03-=-Quick-Start)
 
@@ -10,13 +10,17 @@
 
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/05-=-Configuration)
 
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
-[****]()
+### `[**Full usage**]() TBD`
+- `[**Client only**]()`
+- `[**Server only**]()`
+  - `[**Multiple TLS Crypt V2 Keys per X509 Certificate**]()`
+
+`[**`easytls-cryptv2-verify.sh`**]() TBD`
+[**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/10-=-Metadata-Access-Policy)
+- [**disabled list**](https://github.com/TinCanTech/easy-tls/wiki/11-=-Metadata-Access-Policy-=-disabled-list)
+- [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/20-=-Hardware-Address-Access-Policy)
+- [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/25-=-X509-checks-which-can-be-performed-during-TLS-verification-phase)
+
+`[**`easytls-verify.sh`**]() TBD`
+
+`[**`easytls-client-connect.sh`**]() TBD`
