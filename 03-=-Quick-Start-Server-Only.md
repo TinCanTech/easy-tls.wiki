@@ -1,3 +1,3 @@
-# Quick Start Server Only
+# Quick Start guide: Server Only
 
 TBD
