@@ -18,8 +18,8 @@ This is the **only** data which you must share with your Server.<br>
 This will also generate your OpenVPN `inline` file:
 - `./pki/easytls/alice.inline`<br>
 
-You must now contact your server administrator to get your server fingerprint.<br>
-Then add that fingerprint to your client `inline` file.<br>
+You must now contact your Server administrator to get your Server fingerprint.<br>
+Then add that fingerprint to your Client `inline` file.<br>
 
 Add your the Server fingerprint to your Client `inline` file:<br>
 - Open your `inline` file in a text editor and locate this section:
