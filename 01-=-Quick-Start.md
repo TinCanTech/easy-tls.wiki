@@ -17,7 +17,6 @@ This is the **only** data which you must share with your Server.<br>
 
 This will also generate your OpenVPN `inline` file:
 - `./pki/easytls/alice.inline`<br>
-As a client, this is all you can use Easy-TLS for.<br>
 
 You must now contact your server administrator to get your server fingerprint.<br>
 Then add that fingerprint to your client `inline` file.<br>
