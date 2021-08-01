@@ -1,4 +1,3 @@
-# Quick Start
 ## Before you begin: 
   * In normal mode, Easy-TLS requires that you have installed OpenVPN and Easy-RSA.<br>
   * In No-CA mode, Easy-TLS only requires that you have installed OpenVPN.<br>
