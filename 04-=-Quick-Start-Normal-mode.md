@@ -64,7 +64,9 @@ You must setup your Easy-RSA PKI first.
 
   - Build a second simple key for the same client:
     - `./easytls --subkey-name=key2 build-tls-crypt-v2-client server-name client-name-01`<br>
-      Abbreviation: `./easytls -k=key2 btcv2c server-name client-name-01`
+      Abbreviation: `./easytls -k=key2 btcv2c server-name client-name-01`<br>
+      For option `-k|--subkey-name=<NAME>`, <NAME> can be any contiguous word of your choice.<br>
+      eg: `home` or `head-office`
 
   - Build a key with hardware-lockdown for the same client:
     - `./easytls --subkey-name=hw-lock build-tls-crypt-v2-client server-name client-name-01 AA:AA:AA:AA:AA:AA`<br>
