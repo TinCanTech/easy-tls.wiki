@@ -25,6 +25,12 @@ Supports all "popular" OS:
 * Windows users must start Easy-RSA using `EasyRSA-Start.bat` to start the shell<br>
   and then use `./easytls` in the same way you would use `./easyrsa`.
 
+### Full Installation:
+* Download the following scripts:
+  - [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)
+  - [**`easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-verify.sh)
+  - [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)
+
 ## Howto:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
 
