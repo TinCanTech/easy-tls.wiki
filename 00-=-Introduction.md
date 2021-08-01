@@ -31,7 +31,7 @@ Supports all "popular" OS:
   Download `easytls` to your Easy-RSA working directory<br>
   Use the following:<br>
   `./easytls init-tls`<br>
-  `./easytls selfsign`<br>
+  `./easytls selfsign` (Specify `init-tls no-ca` to use self-signed certificates)<br>
   `./easytls build`<br>
   `./easytls inline`<br>
   `./easytls remove`<br>
