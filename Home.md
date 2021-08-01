@@ -2,7 +2,7 @@
 
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
-[**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/05-=-Configuration)
+[**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/06-=-Configuration)
 
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/07-=-Windows-Usage)
 
