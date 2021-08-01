@@ -8,33 +8,33 @@ Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/eas
 Instead of `wiscii` use your Server name.
 
     This will create your public certificate and private key pair:
-- `./pki/easytls/wiscii.crt`<br>
-- `./pki/easytls/wiscii.key`<br>
+    - `./pki/easytls/wiscii.crt`<br>
+    - `./pki/easytls/wiscii.key`<br>
 
-  This will also generate your unique fingerprint:
-- `./pki/easytls/wiscii.fpr`<br>
-  This is the **only** data which you must share with your Clients.<br>
+    This will also generate your unique fingerprint:
+    - `./pki/easytls/wiscii.fpr`<br>
+      This is the **only** data which you must share with your Clients.<br>
 
-  This will also generate your OpenVPN `inline` file:
-- `./pki/easytls/wiscii.inline`<br>
+    This will also generate your OpenVPN `inline` file:
+    - `./pki/easytls/wiscii.inline`<br>
 
 You must now contact your Clients to get their Client fingerprints.<br>
 Then add those fingerprint to your Server `inline` file.<br>
 
 3. Add your the Client fingerprints to your Server `inline` file:<br>
-- Open your `inline` file in a text editor and locate this section:
-  ```
-  <peer-fingerprint>
-   * Replace this line with your peer's fingerprint *
-  </peer-fingerprint>
-  ```  
-- Add the Client fingerprints:
-  ```
-  <peer-fingerprint>
-  60:94:4E:25:E8:F3:87:34:23:66:D3:24:0C:92:75:FA:A3:27:56:B8:D9:1D:DB:64:87:21:F5:56:7A:8D:4A:3D
-  8F:95:E2:F2:E4:3B:69:9A:E5:CD:33:90:A3:7B:C8:FA:AB:6E:52:59:AE:0F:21:7C:A1:D8:DC:CE:8D:BA:6A:97
-  </peer-fingerprint>
-  ```
+    - Open your `inline` file in a text editor and locate this section:
+    ```
+    <peer-fingerprint>
+     * Replace this line with your peer's fingerprint *
+    </peer-fingerprint>
+    ```  
+    - Add the Client fingerprints:
+    ```
+    <peer-fingerprint>
+    60:94:4E:25:E8:F3:87:34:23:66:D3:24:0C:92:75:FA:A3:27:56:B8:D9:1D:DB:64:87:21:F5:56:7A:8D:4A:3D
+    8F:95:E2:F2:E4:3B:69:9A:E5:CD:33:90:A3:7B:C8:FA:AB:6E:52:59:AE:0F:21:7C:A1:D8:DC:CE:8D:BA:6A:97
+    </peer-fingerprint>
+    ```
 
 You can now use your `inline` file in an OpenVPN configuration file for your Clients to connect to your Server.
 
