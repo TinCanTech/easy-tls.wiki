@@ -26,13 +26,14 @@ Supports all "popular" OS:
   and then use `./easytls` in the same way you would use `./easyrsa`.
 
 ### Full Installation:
-* Download the following scripts:
-  - [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)
-  - [**`easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-verify.sh)
-  - [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)
+Also download the following scripts:
+- [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)
+- [**`easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-verify.sh)
+- [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)
 
-## Howto:
+## Howto and wiki:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
+* https://github.com/TinCanTech/easy-tls/wiki
 
 ## Usage:
 * Start like this:
