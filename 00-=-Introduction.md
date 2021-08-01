@@ -31,9 +31,13 @@ Supports all "popular" OS:
   Download `easytls` to your Easy-RSA working directory<br>
   Use the following:<br>
   `./easytls init-tls`<br>
+  `./easytls selfsign`<br>
   `./easytls build`<br>
   `./easytls inline`<br>
   `./easytls remove`<br>
   `./easytls scripts`<br>
   `./easytls help`<br>
-
+  `./easytls help <command>` - Show specific help for `<command>`<br>
+  `./easytls help options` - Show options help<br>
+  `./easytls help abb` - Show abbreviations<br>
+  `./easytls help config` - Show configuration elements<br>
