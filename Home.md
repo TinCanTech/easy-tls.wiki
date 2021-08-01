@@ -22,8 +22,8 @@
 
 [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/25-=-X509-checks-which-can-be-performed-during-TLS-verification-phase)<br>
 
-`[**`easytls-cryptv2-verify.sh`**]() TBD`
+[**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-cryptv2-verify)
 
-`[**`easytls-verify.sh`**]() TBD`
+[**Configure and use `easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-verify)
 
-`[**`easytls-client-connect.sh`**]() TBD`
+[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-client-connect)
