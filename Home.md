@@ -24,6 +24,6 @@
 
 [**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-cryptv2-verify)
 
-[**Configure and use `easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-verify)
+[**Configure and use `easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/53-=-easytls-verify)
 
-[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-client-connect)
+[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/54-=-easytls-client-connect)
