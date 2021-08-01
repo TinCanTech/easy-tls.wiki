@@ -2,7 +2,7 @@
 Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to a new folder.
 ## Easy-TLS **No-CA** mode
 * Easy-TLS in **No-CA** mode does **not** require an Easy-RSA PKI<br>
-  Also see: [**Full guide Server Only CA mode**](https://github.com/TinCanTech/easy-tls/wiki/04-=-Quick-Start-Normal-mode)
+  Also see: [**Quick Start guide: Server Only Full CA mode**](https://github.com/TinCanTech/easy-tls/wiki/04-=-Quick-Start-Normal-mode)
 ### Use Easy-TLS in **No-CA** mode as a Server only
 1. Initialise Easy-TLS in **No-CA** mode: **`./easytls init-tls no-ca`**<br>
 2. Create your self-signed **Server** X509 certificate: **`./easytls self-sign-server wiscii`**<br>
