@@ -1,4 +1,4 @@
-# Quick start guide: Client Only
+# Quick Start guide: Client Only
 Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to a new folder.
 ## Easy-TLS **No-CA** mode
 * Easy-TLS in **No-CA** mode does **not** require an Easy-RSA PKI<br>
