@@ -21,7 +21,7 @@ Instead of `wiscii` use your Server name.
     - `./pki/easytls/wiscii.inline`<br>
 
 You must now contact your Clients to get their Client fingerprints.<br>
-Then add those fingerprint to your Server `inline` file.<br>
+Then add those fingerprints to your Server `inline` file.<br>
 
 3. Add your the Client fingerprints to your Server `inline` file:<br>
     - Open your `inline` file in a text editor and locate this section:
