@@ -22,23 +22,10 @@ Instead of `bob` use your client name.<br>
 
 ## Create your preferred TLS keys and `inline` files
 ### TLS-AUTH:
-Use Easy-TLS inter-active `build` menu:
-- `./easytls build`
-- Select `[1] TLS-Auth key                   - Legacy HMAC pre-shared key`
+https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth
 
-  Command line to build a TLS Auth key:
-  - `./easytls bta`
+### TLS-CRYPT:
+https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt
 
-Use Easy-TLS inter-active `inline` menu:
-- `./easytls inline`
-- Select `[1] Inline-file with TLS-Auth key for Server`
-  - Enter the name of your server common-name. eg: `server`
-  - Select Key direction 0 - This is the default.
-  - Press enter: You **do** have the private key for this X509 certificate
-  - Press enter: You can not use a Diffie-Hellman parameters file in No-CA mode.
-  - Type `yes`: The file you will over-write will be correctly recreated with a TLS-AUTH inline file.
-
-  Command line to inline a TLS Auth key with a Server certificate:
-  - `./easytls ita <server-name> 0`
-
-
+### TLS-AUTH:
+https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth
