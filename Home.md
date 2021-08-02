@@ -9,8 +9,7 @@
 ### [**Quick start guide**](https://github.com/TinCanTech/easy-tls/wiki/01-=-Quick-Start)
 - [**Quick start guide: Client Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/02-=-Quick-Start-Client-Only-No-CA-mode)
 - [**Quick start guide: Server Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/03-=-Quick-Start-Server-Only-No-CA-mode)
-
-### [**Quick start guide: Easy-TLS Full No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/04-=-Quick-Start-Full-No-CA-mode)
+- [**Quick start guide: Easy-TLS Full No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/04-=-Quick-Start-Full-No-CA-mode)
 
 ### [**Quick start guide: Easy-TLS Normal mode**](https://github.com/TinCanTech/easy-tls/wiki/05-=-Quick-Start-Normal-mode)
 
