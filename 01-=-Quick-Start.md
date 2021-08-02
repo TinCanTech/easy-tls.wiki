@@ -9,6 +9,7 @@
   Use the following:<br>
   `./easytls init-tls`<br>
   `./easytls selfsign` (Specify `init-tls no-ca` to use self-signed certificates)<br>
+  `./easytls status`<br>
   `./easytls build`<br>
   `./easytls inline`<br>
   `./easytls remove`<br>
