@@ -27,5 +27,5 @@ Instead of `bob` use your client name.<br>
 ### TLS-CRYPT:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt**
 
-### TLS-AUTH:
+### TLS-CRYPT-V2:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt-2**
