@@ -29,3 +29,7 @@ Instead of `bob` use your client name.<br>
 
 ### TLS-Crypt-V2:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt-v2**
+
+## Sending the `inline` files to your Clients
+The `inline` files contain private data which must be shared over a secure channel, such as `scp`.
+Do **not** send any files to your clients over an insecure channel, such as `email`.
