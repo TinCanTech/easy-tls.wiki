@@ -4,7 +4,7 @@
 
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/06-=-Configuration)
 
-[**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/07-=-Windows-Usage)
+[**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
 
 ### [**Quick start guide**](https://github.com/TinCanTech/easy-tls/wiki/01-=-Quick-Start)
 - [**Quick start guide: Client Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/02-=-Quick-Start-Client-Only-No-CA-mode)
