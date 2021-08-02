@@ -7,7 +7,7 @@ Note:
   including Linux or Windows, and upload the files to your router when you are finished.<br>
 
 ## Download and install
-1. [Download and install Easy-TLS](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
+1. [**Download and install Easy-TLS**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
 
 ## Use Easy-TLS in **Full No-CA** mode
 2. Initialise Easy-TLS in **No-CA** mode: **`./easytls init no-ca`**<br>
