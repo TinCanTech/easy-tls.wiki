@@ -41,5 +41,5 @@ The inter-active menu now moves automatically to the `inline` menu.
   Command line to build a Client TLS-Crypt-v2 key:
   - `./easytls btcv2c <server-name> <client-name>`
 
-Bonus:
+### Bonus
 - In No-CA mode the peer-fingerprints have been automatically shared.
