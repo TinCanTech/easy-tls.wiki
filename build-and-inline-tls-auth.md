@@ -14,7 +14,7 @@ Use Easy-TLS inter-active `build` menu:
 Use Easy-TLS inter-active `inline` menu:
 - `./easytls inline`
 - Select `[1] Inline-file with TLS-Auth key for Server`
-  - Enter the name of your server common-name. eg: `server`
+  - Enter your server common-name. eg: `server`
   - Select Key direction `0` - This is the default.
   - Press enter: You **do** have the private key for this X509 certificate.
   - Press enter: You can not use a Diffie-Hellman parameters file in No-CA mode.
@@ -27,7 +27,7 @@ Use Easy-TLS inter-active `inline` menu:
 Use Easy-TLS inter-active `inline` menu:
 - `./easytls inline`
 - Select `[2] Inline-file with TLS-Auth key for Client`
-  - Enter the name of your client common-name. eg: `alice`
+  - Enter your client common-name. eg: `alice`
   - Select Key direction `1` - This is the default.
   - Press enter: You **do** have the private key for this X509 certificate.
   - Enter the common-name of your Server (eg: `server`) to automatically share peer-fingerprints.
