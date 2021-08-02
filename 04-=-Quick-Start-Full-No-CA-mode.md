@@ -21,11 +21,11 @@ Instead of `bob` use your client name.<br>
 1. Create all of your client certificates and keys.
 
 ## Create your preferred TLS keys and `inline` files
-### TLS-AUTH:
+### TLS-Auth:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth**
 
-### TLS-CRYPT:
+### TLS-Crypt:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt**
 
-### TLS-CRYPT-V2:
+### TLS-Crypt-V2:
 **https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt-v2**
