@@ -22,10 +22,10 @@ Instead of `bob` use your client name.<br>
 
 ## Create your preferred TLS keys and `inline` files
 ### TLS-AUTH:
-https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth
+**https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth**
 
 ### TLS-CRYPT:
-https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt
+**https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt**
 
 ### TLS-AUTH:
-https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth
+**https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt-2**
