@@ -7,12 +7,12 @@ You must setup your Easy-RSA PKI first.
 ## Start Easy-TLS
 * Initialise: `./easytls init-tls`
 
-### Configure a Easy-TLS
+### Configure your Easy-TLS `custom.group`
+The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in your group. Default: `EASYTLS`
 - `./easytls config custom.group Your-Custom-Group`<br>
   Your `custom.group` will be included in all Client TLS-Crypt-V2 keys and all `inline` files.<br>
   Abbreviation: `./easytls cf cg Your-Custom-Group`<br>
   Example `custom.group` is `TinCanTech`
-
 
 - `./easytls config tmp.dir <temp-dir>`<br>
   Abbreviation: `./easytls cf td /tmp`<br>
@@ -29,7 +29,6 @@ You must setup your Easy-RSA PKI first.
 - `./easytls config inline.hardware on|off`<br>
   Abbreviation: `./easytls cf ih on|off`<br>
   Add TLS-Crypt-V2 hardware-address to Client `inline` files. Default `off`<br>
-
 
 ### Build and `inline` standard TLS keys:
 - Easy-TLS has an inter-active menu to build all TLS keys: `./easytls build`
