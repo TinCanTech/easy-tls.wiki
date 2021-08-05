@@ -1,5 +1,5 @@
 ### Configuring Easy-TLS Server side Authentication scripts
-Once you have got to this stage you can use `./easytls script` to configure the scripts for use by your server.<br>
+Once you have got to this stage you can use `./easytls script` to configure the scripts for use by your Server.<br>
 The defaults are the best starting point. Then raise or lower your security level to accommodate for your clients.<br>
 
 OpenVPN allows for a Server to use either TLS-Auth or TLS-Crypt and both can be combined with TLS-Crypt-V2.<br>
