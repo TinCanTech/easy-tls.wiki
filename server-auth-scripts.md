@@ -7,22 +7,25 @@ Your Server could use either `--tls-auth` and `--tls-crypt-v2`  **OR** `--tls-cr
 Easy-TLS accommodates this feature with the following security settings.<br>
 
 Note:
-- Level `0-2` Allow for all types of TLS keys to connect.
-- Level `3-5` Only allow TLS-Crypt-V2 keys to connect.
+- Level `0-2` Allow for **all** types of TLS keys to connect.
+- Level `3-5` **Only** allow TLS-Crypt-V2 keys to connect.
 
-Security levels:
-* All type of TLS keys can connect:
+**Security levels**:
+* **All types of TLS keys can connect**:
 ```
   [0] Low - Allow all keys to connect, hwaddr verification is not enforced.
 
-  [1] Default - TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
-      Do not require clients to push a hwaddr.
+  [1] Default - Do not require clients to push a hwaddr.
+      TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
+      TLS-Crypt-V2 keys without a hwaddr can connect.
       TLS Auth and Crypt-v1 keys can connect.
 
   [2] Medium - Require all clients to push a hwaddr.
+      TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
+      TLS-Crypt-V2 keys without a hwaddr can connect but must push a hwaddr.
       TLS Auth and Crypt-v1 keys can connect but must push a hwaddr.
 ```
-* Only TLS-Crypt-V2 keys can connect:
+* **Only TLS-Crypt-V2 keys can connect**:
 ```
   [3] Medium-High - Only TLS-Crypt-V2 keys can connect.
       TLS-Crypt-V2 keys without a Hardware-address can still connect.
