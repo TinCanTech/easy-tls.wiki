@@ -76,7 +76,7 @@ The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in y
 
 ### Remove `inline` files and TLS keys:
 It is not possible to edit any key file **and**, in normal mode, Easy-TLS does not allow editing `inline` files.<br>
-If you make a mistake along the way the use `./easytls remove` to delete `inline` and/or key files.
+If you make a mistake then use `./easytls remove` to delete `inline` and/or key files.
 
-
+### Configuring Easy-TLS Server side Authentication scripts
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-auth-scripts)
