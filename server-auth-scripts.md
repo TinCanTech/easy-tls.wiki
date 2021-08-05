@@ -35,4 +35,4 @@ Security levels:
   [5] Very High - hwaddr verification is enforced on all clients.
       TLS-Crypt-V2 key must have a hwaddr and client must push a hwaddr.
 ```
-Note: Levels `4 and 5` may not work with some Client apps. (eg: Android)
+Note: Levels `2, 4 and 5` may not work with some Client apps. (eg: Android)
