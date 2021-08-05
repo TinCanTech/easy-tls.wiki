@@ -52,22 +52,22 @@ The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in y
   then you only need one of these keys.
 
 ### Build and `inline` advanced TLS-Crypt-V2 keys:
-- Build a Server TLS-Crypt-V2 key (Must be done first):
+- Build a **Server** TLS-Crypt-V2 key (Must be done first):
   - `build-tls-crypt-v2-server server-name`<br>
      Abbreviation: `./easytls btcv2s server-name`
 
 - Build multiple Client TLS-Crypt-V2 keys:
-  - Build a simple key:
+  - Build a simple **Client** key:
     - `./easytls build-tls-crypt-v2-client server-name client-name-01`<br>
       Abbreviation: `./easytls btcv2c server-name client-name-01`
 
-  - Build a second simple key for the same client:
+  - Build a second simple key for the same Client:
     - `./easytls --subkey-name=key2 build-tls-crypt-v2-client server-name client-name-01`<br>
       Abbreviation: `./easytls -k=key2 btcv2c server-name client-name-01`<br>
       For option `-k|--subkey-name=<NAME>`, <NAME> can be any contiguous word of your choice.<br>
       eg: `home` or `head-office`
 
-  - Build a key with hardware-lockdown for the same client:
+  - Build a key with hardware-lockdown for the same Client:
     - `./easytls --subkey-name=hw-lock build-tls-crypt-v2-client server-name client-name-01 AA:AA:AA:AA:AA:AA`<br>
       Abbreviation: `./easytls -k=hw-lock btcv2c server-name client-name-01 AA:AA:AA:AA:AA:AA`<br>
       Replace `AA:AA:AA:AA:AA:AA` with the MAC address of your client ethernet card.<br>
