@@ -27,12 +27,10 @@ Note:
 ```
 * **Only TLS-Crypt-V2 keys can connect**:
 ```
-  [3] Medium-High - Only TLS-Crypt-V2 keys can connect.
-      TLS-Crypt-V2 keys without a Hardware-address can still connect.
-      Do not require clients to push a hwaddr.
-      TLS Auth and Crypt-v1 keys can NOT connect. [Level: 3-5]
+  [3] Medium-High - Do not require clients to push a hwaddr.
+      TLS-Crypt-V2 keys without a Hardware-address can connect.
 
-  [4] High - Only TLS-Crypt-V2 keys can connect.
+  [4] High - Require all clients to push a hwaddr.
       TLS-Crypt-v2 keys without a hwaddr can connect but must push a hwaddr.
 
   [5] Very High - hwaddr verification is enforced on all clients.
