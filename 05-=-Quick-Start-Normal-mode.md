@@ -78,41 +78,5 @@ The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in y
 It is not possible to edit any key file **and**, in normal mode, Easy-TLS does not allow editing `inline` files.<br>
 If you make a mistake along the way the use `./easytls remove` to delete `inline` and/or key files.
 
-### Configuring Easy-TLS Server side Authentication scripts
-Once you have got to this stage you can use `./easytls script` to configure the scripts for use by your server.<br>
-The defaults are the best starting point. Then raise or lower your security level to accomodate for your clients.<br>
 
-OpenVPN allows for a Server to use either TLS-AUTH or TLS-Crypt but both can be combined with TLS-Crypt-V2.<br>
-So your Server could have either [ TLS-AUTH and TLS-Crypt-V2 ]  or [ TLS-Crypt and TLS-Crypt-V2 ].<br>
-Easy-TLS accommodates this feature with the following security settings.<br>
-
-Note:
-- Level `0-2` Allow for all types of TLS keys to connect.
-- Level `3-5` Only allow TLS-Crypt-V2 keys to connect.
-
-Security levels:
-* All type of TLS keys can connect:
-```
-  [0] Low - Allow all keys to connect, hwaddr verification is not enforced.
-
-  [1] Default - TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
-      Do not require clients to push a hwaddr.
-      TLS Auth and Crypt-v1 keys can connect.
-
-  [2] Medium - Require all clients to push a hwaddr.
-      TLS Auth and Crypt-v1 keys can connect but must push a hwaddr.
-```
-* Only TLS-Crypt-V2 keys can connect:
-```
-  [3] Medium-High - Only TLS-Crypt-V2 keys can connect.
-      TLS-Crypt-V2 keys without a Hardware-address can still connect.
-      Do not require clients to push a hwaddr.
-      TLS Auth and Crypt-v1 keys can NOT connect. [Level: 3-5]
-
-  [4] High - Only TLS-Crypt-V2 keys can connect.
-      TLS-Crypt-v2 keys without a hwaddr can connect but must push a hwaddr.
-
-  [5] Very High - hwaddr verification is enforced on all clients.
-      TLS-Crypt-V2 key must have a hwaddr and client must push a hwaddr.
-```
-Note: Levels `4 and 5` may not work with some Client apps. (eg: Android)
+[**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-auth-scripts)
