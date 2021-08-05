@@ -2,8 +2,8 @@
 Once you have got to this stage you can use `./easytls script` to configure the scripts for use by your server.<br>
 The defaults are the best starting point. Then raise or lower your security level to accommodate for your clients.<br>
 
-OpenVPN allows for a Server to use either TLS-AUTH or TLS-Crypt but both can be combined with TLS-Crypt-V2.<br>
-So your Server could have either `TLS-AUTH and TLS-Crypt-V2`  **or** `TLS-Crypt and TLS-Crypt-V2`.<br>
+OpenVPN allows for a Server to use either TLS-Auth or TLS-Crypt and both can be combined with TLS-Crypt-V2.<br>
+So your Server could have either `--tls-auth and --tls-crypt-v2`  **OR** `--tls-crypt and --tls-crypt-v2` keys.<br>
 Easy-TLS accommodates this feature with the following security settings.<br>
 
 Note:
