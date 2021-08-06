@@ -11,29 +11,31 @@ Note:
 - Level `3-5` **Only** allow TLS-Crypt-V2 keys to connect.
 
 **Security levels**:
-* **All types of TLS keys can connect**:
 ```
-  [0] Low - Allow all keys to connect, hwaddr verification is not enforced.
-
-  [1] Default - Do not require clients to push a hwaddr.
-      TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
-      TLS-Crypt-V2 keys without a hwaddr can connect.
-      TLS Auth and Crypt-v1 keys can connect.
-
-  [2] Medium - Require all clients to push a hwaddr.
-      TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
-      TLS-Crypt-V2 keys without a hwaddr can connect but must push a hwaddr.
-      TLS Auth and Crypt-v1 keys can connect but must push a hwaddr.
-```
-* **Only TLS-Crypt-V2 keys can connect**:
-```
-  [3] Medium-High - Do not require clients to push a hwaddr.
-      TLS-Crypt-V2 keys without a Hardware-address can connect.
-
-  [4] High - Require all clients to push a hwaddr.
-      TLS-Crypt-v2 keys without a hwaddr can connect but must push a hwaddr.
-
-  [5] Very High - hwaddr verification is enforced on all clients.
-      TLS-Crypt-V2 key must have a hwaddr and client must push a hwaddr.
++----------------------------------------
+| TLS-Auth/Crypt and TLS-Crypt-V2 Server
++----------------------------------------
+| [0] Low - Allow all keys to connect, hwaddr verification is not enforced.
+|
+| [1] Default - Do not require clients to push a hwaddr.
+|     TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
+|     TLS-Crypt-V2 keys without a hwaddr can connect.
+|     TLS Auth and Crypt-v1 keys can connect.
+|
+| [2] Medium - Require all clients to push a hwaddr.
+|     TLS-Crypt-V2 keys with a hwaddr mismatch will be disconnected.
+|     TLS-Crypt-V2 keys without a hwaddr can connect but must push a hwaddr.
+|     TLS Auth and Crypt-v1 keys can connect but must push a hwaddr.
++----------------------------------------
+| TLS-Crypt-V2 ONLY Server
++----------------------------------------
+| [3] Medium-High - Do not require clients to push a hwaddr.
+|     TLS-Crypt-V2 keys without a Hardware-address can connect.
+|
+| [4] High - Require all clients to push a hwaddr.
+|     TLS-Crypt-v2 keys without a hwaddr can connect but must push a hwaddr.
+|
+| [5] Very High - hwaddr verification is enforced on all clients.
+|     TLS-Crypt-V2 key must have a hwaddr and client must push a hwaddr.
 ```
 Note: Levels `2, 4 and 5` may not work with some Client apps. (eg: Android)
