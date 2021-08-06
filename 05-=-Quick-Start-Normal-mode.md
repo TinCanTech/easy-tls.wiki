@@ -79,4 +79,4 @@ It is not possible to edit any key file **and**, in normal mode, Easy-TLS does n
 If you make a mistake then use `./easytls remove` to delete `inline` and/or key files.
 
 ### Configuring Easy-TLS Server side Authentication scripts
-- [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-auth-scripts)
+- [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
