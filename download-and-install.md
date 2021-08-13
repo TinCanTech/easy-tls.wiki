@@ -1,8 +1,9 @@
 This page describes the various way to install Easy-TLS.
 
-Windows notes:
+**Windows notes**:
 - If you are using Windows then you **must** install Openvpn **and** Easy-RSA using the official Openvpn-Installer.
-- You **must** install Easy-TLS into your Easy-RSA working directory. Default: `C:\Program Files\Openvpn\easy-rsa`
+- You **must** install Easy-TLS into your Easy-RSA working directory.<br>
+  Default: `C:\Program Files\Openvpn\easy-rsa`
 
 ### Client
 Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to a new folder or Easy-RSA folder.<br>
