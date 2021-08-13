@@ -4,6 +4,8 @@ You must setup your Easy-RSA PKI first.
   - CA certificate `pki/ca.crt`
   - Server certificate `pki/server-name.crt`
   - Client certificates `pki/client-name-01.crt`, `pki/client-name-02.crt` etc..
+## Install Easy-TLS
+* [**`Download and install Easy-TLS`**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
 ## Start Easy-TLS
 * Initialise: `./easytls init-tls`
 
