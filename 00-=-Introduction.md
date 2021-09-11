@@ -3,8 +3,8 @@ Easy-TLS script does **not** require `root` access to your system.
 
 Easy-TLS Server-side verification scripts **do** need `root` access to your system because they run under Openvpn:
 - `easytls-cryptv2-verify.sh` - TLS-Crypt-V2 key verification and access tool.
-- `easytls-verify.sh` - TLS component verification and access tool.
-- `easytls-client-connect.sh` - High level hardware-address verification and access tool.
+- `easytls-client-connect.sh` - Hardware-address verification and access and connection tracking tool.
+- `easytls-client-disconnect.sh` - Connection tracking tool.
 
 Easy-TLS is intended to:
 * Generate OpenVPN specific TLS keys
@@ -28,8 +28,8 @@ Supports all "popular" OS:
 ### Full Installation:
 Also download the following scripts:
 - [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)
-- [**`easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-verify.sh)
 - [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)
+- [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)
 
 ## Howto and wiki:
 * https://github.com/TinCanTech/easy-tls/blob/master/EasyTLS-Howto-ii.md
@@ -38,7 +38,6 @@ Also download the following scripts:
 ## Usage:
 * Start like this:
   `./easytls init-tls`<br>
-  `./easytls selfsign` (Specify `init-tls no-ca` to use self-signed certificates)<br>
   `./easytls build`<br>
   `./easytls inline`<br>
   `./easytls remove`<br>
@@ -48,3 +47,7 @@ Also download the following scripts:
   `./easytls help options` - Show options help<br>
   `./easytls help abb` - Show abbreviations<br>
   `./easytls help config` - Show configuration elements<br>
+
+For No-CA mode (a.k.a. Peer-fingerprint / selfsigned mode)
+  `./easytls init-tls no-ca`<br>
+  `./easytls selfsign`<br>
