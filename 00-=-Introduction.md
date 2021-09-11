@@ -36,7 +36,7 @@ Also download the following scripts:
 * https://github.com/TinCanTech/easy-tls/wiki
 
 ## Usage:
-* Start like this:
+* Start like this:<br>
   `./easytls init-tls`<br>
   `./easytls build`<br>
   `./easytls inline`<br>
@@ -48,6 +48,6 @@ Also download the following scripts:
   `./easytls help abb` - Show abbreviations<br>
   `./easytls help config` - Show configuration elements<br>
 
-For No-CA mode (a.k.a. Peer-fingerprint / selfsigned mode)
+* For No-CA mode (a.k.a. Peer-fingerprint / selfsigned mode):<br>
   `./easytls init-tls no-ca`<br>
   `./easytls selfsign`<br>
