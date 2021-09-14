@@ -23,7 +23,5 @@
 
 - [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/25-=-X509-checks-which-can-be-performed-during-TLS-verification-phase)<br>
 
-[**Configure and use `easytls-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/53-=-easytls-verify)
-
 [**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/54-=-easytls-client-connect)
 - [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/20-=-Hardware-Address-Access-Policy)<br>
