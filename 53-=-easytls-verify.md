@@ -1,1 +1,0 @@
-This page describes **`easytls-verfify.sh`**
