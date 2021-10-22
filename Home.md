@@ -28,5 +28,5 @@
 [**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/54-=-easytls-client-connect)
 - [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/20-=-Hardware-Address-Access-Policy)<br>
 
-[**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/15-=-Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
+[**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/30-=-Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
 
