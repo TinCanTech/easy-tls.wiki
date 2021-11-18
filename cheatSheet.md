@@ -1,6 +1,6 @@
 This page describes the fastest way to use Easy-TLS.
 
-## TLS-Crypt-v2 Client GROUP keys
+# TLS-Crypt-v2 Client GROUP keys
 **Easy-TLS v2.6** introduced TLS-Crypt-V2 Server/Client GROUP Keys.
 
 How GROUP Keys differ from normal client TLS-Crypt-V2 keys:
@@ -27,5 +27,9 @@ Client:
 It is possible to add hardware lockdown to client Group keys but it is unlikely to be of value.
 
 ## Inline GROUP keys
+
+[[TODO]]
+ 
+## Migrating from Old TLS Keys
 
 [[TODO]]
