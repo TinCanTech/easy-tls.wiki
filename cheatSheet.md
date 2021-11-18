@@ -23,7 +23,7 @@ Client:
 - `./easytls build-tls-crypt-v2-group-client <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>`<br>
   Abbreviation: `bc2gc`<br>
 
-It is possibly to add hardware lockdown but it is unlikely to be of use for Group keys.
+It is possible to add hardware lockdown to client Group keys but it is unlikely to be of value.
 
 ## Inline GROUP keys
 
