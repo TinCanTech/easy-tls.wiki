@@ -2,6 +2,8 @@
 
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
+[**Lightening Start**](https://github.com/TinCanTech/easy-tls/wiki/Lightening-Start)
+
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration)
 
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
