@@ -19,6 +19,7 @@ eg. How many GROUPS are required: `Accounts` , `Sales` or `UK-Sales`
 Server:
 - `./easytls build-tls-crypt-v2-group-server <GROUP_NAME>`<br>
   Abbreviation: `bc2gs`<br>
+
 Client:
 - `./easytls build-tls-crypt-v2-group-client <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>`<br>
   Abbreviation: `bc2gc`<br>
