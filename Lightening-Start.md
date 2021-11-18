@@ -1,7 +1,7 @@
 This page describes the fastest way to use Easy-TLS.
 
 ## TLS-Crypt-v2 Client GROUP keys
-**Easy-TLS v2.6** introduced TLS-Crypt-V2 Client GROUP Keys.
+**Easy-TLS v2.6** introduced TLS-Crypt-V2 Server/Client GROUP Keys.
 
 How GROUP Keys differ from normal client TLS-Crypt-V2 keys:
 - **GROUP keys can be used by multiple clients**.<br>
