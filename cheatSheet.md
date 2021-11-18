@@ -1,19 +1,18 @@
 This page describes the fastest way to use Easy-TLS.
 
-# TLS-Crypt-v2 Server/Client GROUP keys
+# TLS-Crypt-v2 Server/Client GROUP Keys
 **Easy-TLS v2.6** introduced TLS-Crypt-V2 Server/Client GROUP Keys.
 
-How GROUP Keys differ from normal client TLS-Crypt-V2 keys:
+### How TLS-Crypt-V2 GROUP Keys differ from normal Client Keys:
 - **GROUP keys can be used by multiple clients**.<br>
-
-  Normal keys can be used by multiple clients but Easy-TLS expects each X509 client to have it's own key.<br>
+- Normal keys can be used by multiple clients but Easy-TLS expects each X509 client to have it's own key.<br>
   Possibly, multiple client keys via option `--subkey-name`.
 
-Put simply, use `easytls` to create a Server GROUP key.<br>
-eg. Server GROUP key would probably be your Company name.
+Put simply, use `easytls` to create a **Server** GROUP key.<br>
+eg. `Organisation-Unit`
 
-Then create as many Client GROUP keys as are desired.<br>
-eg. How many GROUPS are required: `Accounts` , `Sales` or `UK-Sales`
+Then create as many **Client** GROUP keys as are desired.<br>
+eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends` 
 
 ## Create GROUP keys
 Server:
