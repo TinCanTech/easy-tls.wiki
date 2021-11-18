@@ -2,7 +2,7 @@
 
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
-[**Lightening Start**](https://github.com/TinCanTech/easy-tls/wiki/Lightening-Start)
+[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet)
 
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration)
 
