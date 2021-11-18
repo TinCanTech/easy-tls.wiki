@@ -10,9 +10,11 @@ How GROUP Keys differ from normal client TLS-Crypt-V2 keys:
   Easy-TLS expects each X509 client to have it's own key <br>
   (Possibly, multiple keys via option `--subkey-name`.
 
-Put simply, use `easytls` to create a Server GROUP key and then<br>
-create as many Client GROUP keys as are desired.<br>
-eg. How many GROUPS are required: `Accounts` or `Sales` or `UK-Sales`
+Put simply, use `easytls` to create a Server GROUP key.
+eg. Server GROUP key would probably be your Company name.
+
+Then create as many Client GROUP keys as are desired.<br>
+eg. How many GROUPS are required: `Accounts` , `Sales` or `UK-Sales`
 
 ## Create GROUP keys
 Server:
@@ -21,3 +23,4 @@ Server:
 Client:
 - `./easytls build-tls-crypt-v2-group-client <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>`<br>
   Abbreviation: `bc2gc`<br>
+
