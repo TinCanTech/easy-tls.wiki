@@ -1,4 +1,4 @@
-This page describes the fastest way to use Easy-TLS.
+This page describes the **fastest** way to use Easy-TLS.
 
 # TLS-Crypt-v2 Server/Client GROUP Keys
 **Easy-TLS v2.6** introduced TLS-Crypt-V2 Server/Client GROUP Keys.
