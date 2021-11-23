@@ -27,7 +27,13 @@ It is possible to add hardware lockdown to client Group keys but it is unlikely 
 
 ## Inline GROUP keys
 
-[[TODO]]
+Server:
+- `./easytls inline-tls-crypt-v2-group-server <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>`<br>
+  Abbreviation: `ic2gs`<br>
+
+Client:
+- `./easytls inline-tls-crypt-v2-group-client <CLIENT_X509_COMMON_NAME> <CLIENT_GROUP_NAME>`<br>
+  Abbreviation: `ic2gc`<br>
  
 ## Migrating from Old TLS Keys
 
