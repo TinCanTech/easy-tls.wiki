@@ -44,7 +44,8 @@ Server:
 - Abbreviation: `ic2gs`<br>
 
 Client:
-  ```./easytls inline-tls-crypt-v2-group-client \
+  ```
+  ./easytls inline-tls-crypt-v2-group-client \
       <CLIENT_X509_COMMON_NAME> <CLIENT_GROUP_NAME>
   ```
 
