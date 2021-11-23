@@ -16,24 +16,37 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 
 ## Create GROUP keys
 Server:
-- `./easytls build-tls-crypt-v2-group-server <SERVER_GROUP_NAME>`<br>
-  Abbreviation: `bc2gs`<br>
+  ```
+  ./easytls build-tls-crypt-v2-group-server <SERVER_GROUP_NAME>
+  ```
+
+- Abbreviation: `bc2gs`<br>
 
 Client:
-- `./easytls build-tls-crypt-v2-group-client <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>`<br>
-  Abbreviation: `bc2gc`<br>
+  ```
+  ./easytls build-tls-crypt-v2-group-client \
+      <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>
+  ```
+
+- Abbreviation: `bc2gc`<br>
 
 It is possible to add hardware lockdown to client Group keys but it is unlikely to be of value.
 
 ## Inline GROUP keys
 
 Server:
-- `./easytls inline-tls-crypt-v2-group-server <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>`<br>
-  Abbreviation: `ic2gs`<br>
+  ```
+  ./easytls inline-tls-crypt-v2-group-server <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>
+  ```
+
+- Abbreviation: `ic2gs`<br>
 
 Client:
-- `./easytls inline-tls-crypt-v2-group-client <CLIENT_X509_COMMON_NAME> <CLIENT_GROUP_NAME>`<br>
-  Abbreviation: `ic2gc`<br>
+  ```./easytls inline-tls-crypt-v2-group-client \
+      <CLIENT_X509_COMMON_NAME> <CLIENT_GROUP_NAME>
+  ```
+
+- Abbreviation: `ic2gc`<br>
  
 ## Migrating from Old TLS Keys
 
