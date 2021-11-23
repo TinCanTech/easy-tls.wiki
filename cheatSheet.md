@@ -17,7 +17,8 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 ## Create GROUP keys
 Server:
   ```
-  ./easytls build-tls-crypt-v2-group-server <SERVER_GROUP_NAME>
+  ./easytls build-tls-crypt-v2-group-server \
+      <SERVER_GROUP_NAME>
   ```
 
 - Abbreviation: `bc2gs`<br>
@@ -36,7 +37,8 @@ It is possible to add hardware lockdown to client Group keys but it is unlikely 
 
 Server:
   ```
-  ./easytls inline-tls-crypt-v2-group-server <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>
+  ./easytls inline-tls-crypt-v2-group-server \
+      <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>
   ```
 
 - Abbreviation: `ic2gs`<br>
