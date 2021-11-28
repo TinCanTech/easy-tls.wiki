@@ -10,7 +10,7 @@ Does **not** require `root` access.
 - Maintain the integrity of certificate and key status.
 
 > ## Required: [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)<br>
-> This script executes various tests on TLS-Crypt-V2 Key `metadata`.
+> This script executes various security tests on TLS-Crypt-V2 Key `metadata`. (Optionally, X509 certificates)
 > - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 > - Optional: `N/A`
 > - Does **not** require `root` access. (Although, that is the easy option)
