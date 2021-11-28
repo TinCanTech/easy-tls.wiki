@@ -9,18 +9,18 @@ Does **not** require `root` access.
 - Generate various types of OpenVPN compatible `.inline` files.
 - Maintain the integrity of certificate and key status.
 
-> ## [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)<br>
+> ## Required: [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)<br>
 > This script executes various tests on TLS-Crypt-V2 Key `metadata`.
 > - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 > - Optional: `N/A`
 > - Does **not** require `root` access. (Although, that is the easy option)
 
->> [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)<br>
+>> Optional: [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)<br>
 >> - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
 >> - Does **not** require `root` access. (Although, that is the easy option)
 
->> [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)<br>
+>> Optional: [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)<br>
 >> - **Requires**: `N/A`
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
 >> - Does **not** require `root` access. (Although, that is the easy option)
