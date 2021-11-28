@@ -1,7 +1,8 @@
-This page explains the Easy-TLS hierarchy
+This page explains the Easy-TLS hierarchy and requirements
 
-# [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls)
-You must use `easytls`, so, this must be the **Root**.
+# Required: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls)
+You must use `easytls`, so, this must be the **Root**.<br>
+Does **not** require `root` access.
 
 - Generate OpenVPN TLS keys, for use with: `--tla-auth`, `--tls-crypt` & `--tls-crypt-v2`.<br>
     - Specifically, generate extended key `metadata` for TLS-Crypt-V2 Keys.
@@ -12,12 +13,15 @@ You must use `easytls`, so, this must be the **Root**.
 > This script executes various tests on TLS-Crypt-V2 Key `metadata`.
 > - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 > - Optional: `N/A`
+> - Does **not** require `root` access. (Although, that is the easy option)
 
 >> [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)<br>
 >> - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
+>> - Does **not** require `root` access. (Although, that is the easy option)
 
 >> [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)<br>
 >> - **Requires**: `N/A`
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
+>> - Does **not** require `root` access. (Although, that is the easy option)
 
