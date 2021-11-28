@@ -18,13 +18,13 @@ Does **not** require `root` access.
 > - Windows requires Easy-RSA 3.0.5+
 > - Optionally requires OpenSSL 1.1+
 
->> Optional: [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)<br>
+>> ### Optional: [**`easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-connect.sh)<br>
 >> - **Requires**: [**`easytls-metadata.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-metadata.lib)
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
 >> - Does **not** require `root` access. (Although, that is the easy option)
 >> - Windows requires Easy-RSA 3.0.5+
 
->> Optional: [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)<br>
+>> ### Optional: [**`easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-client-disconnect.sh)<br>
 >> - **Requires**: `N/A`
 >> - Optional: [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)
 >> - Does **not** require `root` access. (Although, that is the easy option)
