@@ -56,7 +56,7 @@ Client:
 ## GROUP Key hierarchy example
 
 ```
--- [*]: OpenVPN Server
+===[*]: OpenVPN Server
     |
     +-> [S-HELIOS]: Single Server GROUP key.
          |
