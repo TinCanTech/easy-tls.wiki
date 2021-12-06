@@ -58,13 +58,15 @@ Client:
 ```
 -- [*]: OpenVPN Server
     |
-    +-> [S]: Single Server GROUP key.
+    +-> [S-HELIOS]: Single Server GROUP key.
          |
-         +-> [C1]: Client GROUP key #1 Family. (x5 users)
+         +-> [C1-Mercury]: Client GROUP key #1 Family. (x6 users)
          |
-         +-> [C2]: Client GROUP key #2 Friends. (x11 users)
+         +-> [C2-Venus]: Client GROUP key #2 Friends. (x11 users)
          |
-         +-> [C3]: Client GROUP key #3 Other. (x3 users)
+         +-> [C3-Mars]: Client GROUP key #3 Other. (x3 users)
+         |
+         ...
 ```
 
 ## Migrating from Old TLS Keys
