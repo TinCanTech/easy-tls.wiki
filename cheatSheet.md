@@ -52,7 +52,21 @@ Client:
   ```
 
 - Abbreviation: `ic2gc`<br>
- 
+
+## GROUP Key hierarchy:
+
+```
+-- [*]: OpenVPN Server
+    |
+    +-> [S]: Single Server GROUP key.
+         |
+         +-> [C1]: Client GROUP key _Family_.
+         |
+         +-> [C2]: Client GROUP key _Friends_.
+         |
+         +-> [C3]: Client GROUP key _Other_.
+```
+
 ## Migrating from Old TLS Keys
 
 [[TODO]]
