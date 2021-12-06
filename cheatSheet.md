@@ -53,18 +53,18 @@ Client:
 
 - Abbreviation: `ic2gc`<br>
 
-## GROUP Key hierarchy:
+## GROUP Key hierarchy example
 
 ```
 -- [*]: OpenVPN Server
     |
     +-> [S]: Single Server GROUP key.
          |
-         +-> [C1]: Client GROUP key _Family_.
+         +-> [C1]: Client GROUP key #1 Family. (x5 users)
          |
-         +-> [C2]: Client GROUP key _Friends_.
+         +-> [C2]: Client GROUP key #2 Friends. (x11 users)
          |
-         +-> [C3]: Client GROUP key _Other_.
+         +-> [C3]: Client GROUP key #3 Other. (x3 users)
 ```
 
 ## Migrating from Old TLS Keys
