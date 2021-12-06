@@ -26,12 +26,14 @@ Server:
 Client:
   ```
   ./easytls build-tls-crypt-v2-group-client \
-      <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME>
+      <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
   ```
 
 - Abbreviation: `bc2gc`<br>
 
-It is possible to add hardware lockdown to client Group keys but it is unlikely to be of value.
+It is possible to add Hardware and/or IP-Address lock-down to client Group keys but it is unlikely to be of value.
+- `HWADDR` (MAC-Address) as: `01:23:45:67:89:0A`, `01-23-45-67-89-0A` or `01234567890A`
+- `IP-RANGE` (CIDR) as: `network/bits`. eg. `1.2.3.0/24`
 
 ## Inline GROUP keys
 
