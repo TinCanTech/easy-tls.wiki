@@ -56,7 +56,7 @@ Client:
 ## GROUP Key hierarchy example
 This hierarchy may not be what you expect.
 
-Standard: One Key per Server.
+**Standard**: One Key per Server.
 ```
 ===[*]: OpenVPN Server
     |
@@ -71,7 +71,7 @@ Standard: One Key per Server.
          ...
 ```
 
-Alternate: One Key per Data-Centre
+**Alternate**: One Key per Data-Centre
 ```
 ===[*]: [S-HELIOS]: Single Server GROUP key.
     |
