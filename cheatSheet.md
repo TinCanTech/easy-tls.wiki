@@ -15,7 +15,7 @@ Then create as many **Client** GROUP keys as are desired.<br>
 eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends` 
 
 ## Create GROUP keys
-Server:
+**Server**:
   ```
   ./easytls build-tls-crypt-v2-group-server \
       <SERVER_GROUP_NAME>
@@ -23,7 +23,7 @@ Server:
 
 - Abbreviation: `bc2gs`<br>
 
-Client:
+**Client**:
   ```
   ./easytls build-tls-crypt-v2-group-client \
       <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
@@ -37,7 +37,7 @@ It is possible to add Hardware and/or IP-Address lock-down to client Group keys 
 
 ## Inline GROUP keys
 
-Server:
+**Server**:
   ```
   ./easytls inline-tls-crypt-v2-group-server \
       <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>
@@ -45,7 +45,7 @@ Server:
 
 - Abbreviation: `ic2gs`<br>
 
-Client:
+**Client**:
   ```
   ./easytls inline-tls-crypt-v2-group-client \
       <CLIENT_X509_COMMON_NAME> <CLIENT_GROUP_NAME>
