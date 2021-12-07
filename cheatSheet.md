@@ -54,7 +54,9 @@ Client:
 - Abbreviation: `ic2gc`<br>
 
 ## GROUP Key hierarchy example
+This hierarchy may not be what you expect.
 
+Standard: One Key per Server.
 ```
 ===[*]: OpenVPN Server
     |
@@ -67,6 +69,33 @@ Client:
          +-> [C3-Mars]: Client GROUP key #3 Other. (x3 users)
          |
          ...
+```
+
+Alternate: One Key per Data-Centre
+```
+===[*]: [S-HELIOS]: Single Server GROUP key.
+    |
+    +-> OpenVPN Server #1
+    |    |
+    |    +-> [C1-Mercury]: Client GROUP key #1 Family. (x6 users)
+    |    |
+    |    +-> [C2-Venus]: Client GROUP key #2 Friends. (x11 users)
+    |    |
+    |    +-> [*C3-Mars]: Client GROUP key #3 Other. (x3 users)
+    |    |
+    |    ...
+    |
+    +-> OpenVPN Server #2
+    |    |
+    |    +-> [*C3-Mars]: Client GROUP key #3 Other. (x3 users)
+    |    |
+    |    +-> [C4-Jupiter]: Client GROUP key #4 Office. (x2 users)
+    |    |
+    |    +-> [C5-Saturn]: Client GROUP key #5 Remote#1 (x1 users)
+    |    |
+    |    ...
+    |
+    ...
 ```
 
 ## Migrating from Old TLS Keys
