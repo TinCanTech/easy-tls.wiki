@@ -56,9 +56,9 @@ It is possible to add Hardware and/or IP-Address lock-down to client Group keys 
 ## GROUP Key hierarchy example
 This hierarchy may not be what you expect.
 
-Using Easy-TLS, each TLS-Crypt-V2 Client GROUP Key can be individually `disabled` on a per Server basis.
-These keys can be `disabled` and `enabled` on-the-fly, without requiring a Server to reload or restart.
-This allows groups of users to be effectively _herded_ from server to server, given a little time.
+Using Easy-TLS, each TLS-Crypt-V2 Client GROUP Key can be individually `disabled` on a per Server basis.<br>
+These keys can be `disabled` and `enabled` on-the-fly, without requiring a Server to reload or restart.<br>
+This allows groups of users to be effectively _herded_ from server to server, given a little time.<br>
 
 **Standard**: One Key per Server.
 ```
