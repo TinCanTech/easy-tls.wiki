@@ -2,6 +2,8 @@
 
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
+[**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
+
 [**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet)
 
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration)
