@@ -37,7 +37,7 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 
 It is possible to add Hardware and/or IP-Address lock-down to client Group keys but it is unlikely to be of value.
 - `HWADDR` (MAC-Address) as: `01:23:45:67:89:0A`, `01-23-45-67-89-0A` or `01234567890A`
-- `IP-RANGE` (CIDR) as: `network/bits`. eg. `1.2.3.0/24`
+- `IP-RANGE` (CIDR) as: `network/bits`. eg. `1.2.3.0/24`, `2000:1:2:3::/64` (IPv4/6)
 
 ## Inline GROUP keys
 
