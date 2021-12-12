@@ -1,8 +1,13 @@
 This page describes the various way to install Easy-TLS.
 
+## Pre-requisites:
+- OpenVPN version 2.5+
+- Easy-RSA version 3.0.5+
+- OpenSSL version 1.1.0+
+
 **Windows notes**:
 - If you are using Windows then you **must** install Openvpn **and** Easy-RSA using the **official Openvpn-Installer**.
-- You **must** install Easy-TLS into your Easy-RSA working directory.<br>
+- You **must** install Easy-**TLS** into your Easy-**RSA** working directory.<br>
   Default: `C:\Program Files\Openvpn\easy-rsa`
 
 ### Client
