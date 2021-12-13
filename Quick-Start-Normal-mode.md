@@ -7,8 +7,7 @@ You must setup your Easy-RSA PKI first.
 ## Install Easy-TLS
 * [**`Download and install Easy-TLS`**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
 ## Start Easy-TLS
-* [**`Initialise Easy-TLS`**](https://github.com/TinCanTech/easy-tls/wiki/Initialise)
-Initialise: `./easytls init-tls`
+* Initialise: `./easytls init-tls`
 
 ### Configure your Easy-TLS `custom.group`
 The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in your group. Default: `EASYTLS`
