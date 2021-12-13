@@ -23,7 +23,7 @@
 
 [**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)<br>
 
-[**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-cryptv2-verify)
+[**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-cryptv2-verify)
 
 - [**disabled list**](https://github.com/TinCanTech/easy-tls/wiki/11-=-Metadata-Access-Policy-=-disabled-list)<br>
 
