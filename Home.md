@@ -21,7 +21,7 @@
 
 [**Multiple TLS Crypt V2 Keys per X509 Certificate**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-TLS-Crypt-V2-Keys-per-X509-Certificate)
 
-[**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/10-=-Metadata-Access-Policy)<br>
+[**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)<br>
 
 [**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/52-=-easytls-cryptv2-verify)
 
