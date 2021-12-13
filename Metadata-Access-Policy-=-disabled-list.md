@@ -1,4 +1,5 @@
-Use `easytls` to quickly `disable` or `enable` a TLS-Crypt-V2 key, by adding the key serial-number to the `disabled-list`
+Use `easytls` to quickly `disable` or `enable` a TLS-Crypt-V2 key,<br>
+by adding the key serial-number to the `disabled-list`
 
 - `./easytls disable client01`
 
