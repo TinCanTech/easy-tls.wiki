@@ -19,6 +19,7 @@ The `custom.group` identifies `inline` files and TLS-Crypt-v2 files created in y
 - `./easytls config tmp.dir <temp-dir>`<br>
   Abbreviation: `./easytls cf td /tmp`<br>
   This is only used by Server side verification scripts used with your Openvpn Server.<br>
+  [**`Config: temporary-directory`**](https://github.com/TinCanTech/easy-tls/wiki/config-=-temporary-directory)<br>
   Recommanded settings:
   - Linux with `systemd`: `/tmp` (This is the default for Linux)<br>
   - Linux without `systemd`: `/var/tmp/easytls` (You must create this directory)<br>
