@@ -29,7 +29,7 @@
 
 - [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/X509-checks-which-can-be-performed-during-TLS-verification-phase)<br>
 
-[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/54-=-easytls-client-connect)
+[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-client-connect)
 - [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/20-=-Hardware-Address-Access-Policy)<br>
 
 [**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
