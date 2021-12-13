@@ -19,7 +19,7 @@
 
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
 
-[**Multiple TLS Crypt V2 Keys per X509 Certificate**](https://github.com/TinCanTech/easy-tls/wiki/15-=-Multiple-TLS-Crypt-V2-Keys-per-X509-Certificate)
+[**Multiple TLS Crypt V2 Keys per X509 Certificate**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-TLS-Crypt-V2-Keys-per-X509-Certificate)
 
 [**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/10-=-Metadata-Access-Policy)<br>
 
