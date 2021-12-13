@@ -11,11 +11,11 @@
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
 
 ### [**Quick start guide**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start)
-- [**Quick start guide: Client Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/02-=-Quick-Start-Client-Only-No-CA-mode)
-- [**Quick start guide: Server Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/03-=-Quick-Start-Server-Only-No-CA-mode)
-- [**Quick start guide: Easy-TLS Full No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/04-=-Quick-Start-Full-No-CA-mode)
+- [**Quick start guide: Client Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Client-Only-No-CA-mode)
+- [**Quick start guide: Server Only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Server-Only-No-CA-mode)
+- [**Quick start guide: Easy-TLS Full No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Full-No-CA-mode)
 
-### [**Quick start guide: Easy-TLS Normal mode**](https://github.com/TinCanTech/easy-tls/wiki/05-=-Quick-Start-Normal-mode)
+### [**Quick start guide: Easy-TLS Normal mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Normal-mode)
 
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
 
