@@ -1,5 +1,7 @@
 # Welcome to the Easy-TLS wiki
 
+[To do list.](https://github.com/TinCanTech/easy-tls/wiki/TODO)
+
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
 [**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
