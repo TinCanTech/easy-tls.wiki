@@ -25,7 +25,7 @@
 
 [**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-cryptv2-verify)
 
-- [**disabled list**](https://github.com/TinCanTech/easy-tls/wiki/11-=-Metadata-Access-Policy-=-disabled-list)<br>
+- [**disabled list**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy-=-disabled-list)<br>
 
 - [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/25-=-X509-checks-which-can-be-performed-during-TLS-verification-phase)<br>
 
