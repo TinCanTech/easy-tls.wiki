@@ -1,13 +1,14 @@
 ## Before you begin: 
-  * In **normal mode**, Easy-TLS requires that you have installed OpenVPN and Easy-RSA.<br>
+  * In **Normal mode**, Easy-TLS requires that you have installed OpenVPN and Easy-RSA.<br>
   * In **No-CA mode**, Easy-TLS only requires that you have installed OpenVPN.<br>
-    **Note**: If you are using Windows then Easy-TLS always requires Easy-RSA.
+    **Note**: If you are using Windows then Easy-TLS **always** requires Easy-RSA.
 
 ### Start like this:
   Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to your Easy-RSA working directory<br>
 
   Use the following:<br>
   `./easytls init-tls`<br>
+  or `./easytls init-tls no-ca`<br>
   `./easytls selfsign` (Specify `init-tls no-ca` to use self-signed certificates)<br>
   `./easytls status`<br>
   `./easytls build`<br>
