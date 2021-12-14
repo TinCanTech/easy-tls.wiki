@@ -15,7 +15,9 @@ Editorial: _Using a GROUP key has the side effect of being able to arbitrarily c
   Possibly, multiple client keys via option `--subkey-name`.
 
 Put simply, use `easytls` to create a **Server** GROUP key.<br>
-eg. `Organisation-Unit`
+eg. `Organisation-Unit`<br>
+**Note**: If you already have a TLS-Crypt-V2 key for your server then you can (and should) use that key to generate Client keys from.<br>
+You do **not** require a new Server Group key.
 
 Then create as many **Client** GROUP keys as are desired.<br>
 eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends` 
@@ -32,10 +34,12 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 **Client**:
   ```
   ./easytls build-tls-crypt-v2-group-client \
-      <SERVER_GROUP_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
+      <SERVER_KEY_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
   ```
 
 - Abbreviation: `bc2gc`<br>
+
+Note: If you already have a TLS-Crypt-V2 Server key then use that name for `<SERVER_KEY_NAME>`
 
 It is possible to add Hardware and/or IP-Address lock-down to client Group keys but it is unlikely to be of value.
 - `HWADDR` (MAC-Address) eg: `01:23:45:67:89:0A`
