@@ -39,7 +39,7 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 
 - Abbreviation: `bc2gc`<br>
 
-Note: If you already have a TLS-Crypt-V2 Server key then use that name for `<SERVER_KEY_NAME>`
+- **Note**: If you already have a TLS-Crypt-V2 Server key then use that name for `<SERVER_KEY_NAME>`
 
 It is possible to add Hardware and/or IP-Address lock-down to client Group keys but it is unlikely to be of value.
 - `HWADDR` (MAC-Address) eg: `01:23:45:67:89:0A`
