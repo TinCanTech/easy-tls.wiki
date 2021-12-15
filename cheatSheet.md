@@ -2,10 +2,12 @@ This page describes the **fastest** way to use Easy-TLS.
 
 **Required**: [**`download-and-install`**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
 
-# TLS-Crypt-v2 Server/Client GROUP Keys
+# TLS-Crypt-v2 Client GROUP Keys
 **Easy-TLS v2.6** introduced TLS-Crypt-V2 Server/Client GROUP Keys.
 
 **Note**: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) is required.  Versions prior to **v2.7.0** do **not** create keys with the correct names.
+
+**Note**: All Server TLS-Crypt-V2 keys are Group keys, by default.
 
 Editorial: _Using a GROUP key has the side effect of being able to arbitrarily classify clients_.
 
