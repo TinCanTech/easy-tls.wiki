@@ -23,7 +23,9 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 
 ## Create GROUP keys
 **Server**:
-  **Note**: If you already have a TLS-Crypt-V2 Server key then you do **not** need a new one, skip this single step.<br>
+
+- **Note**: If you already have a TLS-Crypt-V2 Server key then you do **not** need a new one, skip this single step.<br>
+
   ```
   ./easytls build-tls-crypt-v2-group-server \
       <SERVER_GROUP_NAME>
@@ -32,6 +34,9 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
 - Abbreviation: `bc2gs`<br>
 
 **Client**:
+
+- **Note**: You can **not** skip this step.<br>
+
   ```
   ./easytls build-tls-crypt-v2-group-client \
       <SERVER_KEY_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
@@ -49,11 +54,12 @@ It is possible to add Hardware and/or IP-Address lock-down to client Group keys 
 
 **Server**:
   ```
-  ./easytls inline-tls-crypt-v2-group-server \
+  ./easytls inline-tls-crypt-v2-server \
       <SERVER_X509_COMMON_NAME> <SERVER_GROUP_NAME>
   ```
 
-- Abbreviation: `ic2gs`<br>
+- Abbreviation: `ic2s`<br>
+- **Note**: All Server TLS-Crypt-V2 keys are suitable as Group keys, by default.
 
 **Client**:
   ```
@@ -111,6 +117,7 @@ This allows groups of users to be effectively _herded_ from server to server, gi
     |
     ...
 ```
+**Note**: In order to deploy a Server TLS-Crypt-V2 key as a _Data-Centre_ key, some manual work is required.
 
 ## Migrating from Old TLS Keys
 
