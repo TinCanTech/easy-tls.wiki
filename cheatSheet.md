@@ -22,8 +22,8 @@ Then create as many **Client** GROUP keys as are desired.<br>
 eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends` 
 
 ## Create GROUP keys
-**Note**: If you already have a TLS-Crypt-V2 Server key then you do **not** need a new one, skip this single step.<br>
 **Server**:
+  **Note**: If you already have a TLS-Crypt-V2 Server key then you do **not** need a new one, skip this single step.<br>
   ```
   ./easytls build-tls-crypt-v2-group-server \
       <SERVER_GROUP_NAME>
