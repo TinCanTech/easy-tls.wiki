@@ -18,7 +18,7 @@ Editorial: _Using a GROUP key has the side effect of being able to arbitrarily c
 
 Put simply, use `easytls` to create a **Server** GROUP key.<br>
 eg. `Organisation-Unit`<br>
-**Note**: If you already have a TLS-Crypt-V2 key for your server then you can (and should) use that key to generate Client keys from. You do **not** require a new Server Group key.
+**Note**: If you already have a TLS-Crypt-V2 key for your Server then you can (and should) use that key to generate Client keys from. You do **not** require a new Server Group key.
 
 Then create as many **Client** GROUP keys as are desired.<br>
 eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends` 
