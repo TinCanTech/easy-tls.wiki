@@ -38,3 +38,18 @@ See: [**`Easy-TLS No-CA mode`**](https://github.com/TinCanTech/easy-tls/wiki/no-
 
 ----
 
+## Easy-TLS Access Policies
+
+Easy-TLS allows ...
+
+See: [**`Easy-TLS Access Levels`**](https://github.com/TinCanTech/easy-tls/wiki/access-levels)
+
+----
+
+## Easy-TLS TLS-Crypt-V2 Key Hierarchy
+
+foo ..
+
+See: [**`TLS-Crypt-V2 Key hierarchy`**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
+
+----
