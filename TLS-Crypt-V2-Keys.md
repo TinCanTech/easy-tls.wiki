@@ -33,7 +33,7 @@ To use Easy-TLS in No-CA mode, initialize Easy-TLS like so: `./easytls init no-c
 With these certificates, in place of a regular PKI, you can now create your TLS-Crypt-V2 key suite.<br>
 (Standard TLS-Auth and TLS-Crypt also work in No-CA mode)<br>
 
-### East-TLS access levels
+## East-TLS access levels
 
 The simplest level of access policy is the Easy-TLS `disabled-list`.  Any TLS-Crypt-V2 key can be `disabled/enabled` immediately via this list.
 
