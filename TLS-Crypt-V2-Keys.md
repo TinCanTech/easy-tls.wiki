@@ -10,7 +10,7 @@ You may like to know; _How do TLS-Crypt-V2 keys differ from other TLS keys in Op
 
 -  **TLS-Crypt-V2** allows each Client to use its own **unique** key, or any other combination of unique vs. pre-shared keys.<br>
 
-### Easy-TLS default mode (Requires Easy-RSA)
+## Easy-TLS default mode (Requires Easy-RSA)
 
 With that in mind, Easy-TLS default mode is to create a unique TLS-Crypt-V2 key per X509 Server and X509 Client.<br>
 - In this mode, it is also possible to create `sub` keys, which allow each Client to have more than one TLS-Crypt-V2 key per X509 certificate.
@@ -65,4 +65,14 @@ Note:
   If a key contains IP `filter-addresses` then these are matched automatically,<br>
   if option `PEER_IP_MATCH` is set. Otherwise, mismatches are ignored.
 
+## Easy-TLS No-CA mode (Easy-RSA not required)
 
+**Note**: To use self-signed certificates created by No-CA Mode, requires **OpenVPN 2.6.0**
+
+To use Easy-TLS in No-CA mode, initialize Easy-TLS like so: `./easytls init no-ca`
+
+- To create self-signed Server certificates use: `./easytls sss <server-name>`<br>
+- To create self-signed Client certificates use: `./easytls ssc <client-name>`<br>
+
+With these certificates, in place of a regular PKI, you can now create your TLS-Crypt-V2 key suite.<br>
+(Standard TLS-Auth and TLS-Crypt also work in No-CA mode)<br>
