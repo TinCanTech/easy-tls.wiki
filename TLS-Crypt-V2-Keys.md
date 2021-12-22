@@ -6,7 +6,7 @@ This page is intended as an introduction to how Easy-TLS uses TLS-Crypt-V2 Keys.
 
 You may like to know, _how do TLS-Crypt-V2 keys differ from other TLS keys in OpenVPN_ ?
 
--  **TLS-Auth** and **TLS-Crypt** keys are **pre-shared** keys and the same key must be used by the Server and all the Clients.<br>
+-  **TLS-Auth** and **TLS-Crypt** keys are **pre-shared** keys. The same key must be used by the Server and all the Clients.<br>
 
 -  **TLS-Crypt-V2** allows each Client to use its own **unique** key, or any other combination of unique vs. pre-shared keys.<br>
 
