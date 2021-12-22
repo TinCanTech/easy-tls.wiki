@@ -2,9 +2,9 @@ This page is intended as an introduction to how Easy-TLS uses TLS-Crypt-V2 Keys.
 
 ----
 
-# Easy-TLS TLS-Crypt-V2 Keys
+# Easy-TLS Crypt-V2 Keys
 
-You may like to know; _How do TLS-Crypt-V2 keys differ from other TLS keys in OpenVPN_ ?
+You may like to know; _**How do** TLS-Crypt-V2 keys differ from other TLS keys in OpenVPN_ ?
 
 -  **TLS-Auth** and **TLS-Crypt** keys are **pre-shared** keys. The same key must be used by the Server and all the Clients.<br>
 
@@ -40,7 +40,7 @@ See: [**`Easy-TLS No-CA mode`**](https://github.com/TinCanTech/easy-tls/wiki/no-
 
 ## Easy-TLS Access Policies
 
-Easy-TLS allows ...
+Easy-TLS allows many levels of access filtering.
 
 See: [**`Easy-TLS Access Levels`**](https://github.com/TinCanTech/easy-tls/wiki/access-levels)
 
@@ -48,7 +48,7 @@ See: [**`Easy-TLS Access Levels`**](https://github.com/TinCanTech/easy-tls/wiki/
 
 ## Easy-TLS TLS-Crypt-V2 Key Hierarchy
 
-foo ..
+TLS-Cryp-V2 Key he=ierarchy may surprise you.
 
 See: [**`TLS-Crypt-V2 Key hierarchy`**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
 
