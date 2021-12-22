@@ -10,6 +10,8 @@ You may like to know; _How do TLS-Crypt-V2 keys differ from other TLS keys in Op
 
 -  **TLS-Crypt-V2** allows each Client to use its own **unique** key, or any other combination of unique vs. pre-shared keys.<br>
 
+----
+
 ## Easy-TLS default mode (Requires Easy-RSA)
 
 With that in mind, Easy-TLS default mode is to create a unique TLS-Crypt-V2 key per X509 Server and X509 Client.<br>
@@ -20,6 +22,8 @@ With that in mind, Easy-TLS default mode is to create a unique TLS-Crypt-V2 key 
 - Server TLS-Crypt-V2 keys can are free to span any hierarchy (On my TODO list).
 
 - Client TLS-Crypt-V2 keys are then subject to the access rules which Easy-TLS can leverage.
+
+----
 
 ## Easy-TLS No-CA mode (Easy-RSA not required)
 
@@ -32,6 +36,8 @@ To use Easy-TLS in No-CA mode, initialize Easy-TLS like so: `./easytls init no-c
 
 With these certificates, in place of a regular PKI, you can now create your TLS-Crypt-V2 key suite.<br>
 (Standard TLS-Auth and TLS-Crypt also work in No-CA mode)<br>
+
+----
 
 ## East-TLS access levels
 
