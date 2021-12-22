@@ -1,12 +1,10 @@
-# Introduction
-OpenVPN can run in Peer-Fingerprint mode which means that it does not require a CA and full PKI from Easy-RSA.
-
-Easy-TLS can be run in No CA Mode which also no longer requires a CA and full PKI.
+This page describes how to use Easy-TLS in No-CA mode.
+# Easy-TLS No-CA mmode
+OpenVPN can run in `Peer-Fingerprint` mode, which means that it does not require a CA and full PKI from Easy-RSA. Instead OpenVPN uses self-signed certificate fingerprints to validate each end.
 
 ## Requirements
-- ~Easy-RSA3: Required only for initialisation - https://github.com/OpenVPN/easy-rsa~
-- Easy-TLS: Required for building TLS keys - https://github.com/TinCanTech/easy-tls<br>
-  And generating self-signed certificates. <br>
+- **OpenVPN version 2.6.0**
+- Easy-TLS: For generating self-signed certificates and building TLS keys.<br>
 
 ## Setup
 - ~Install Easy-RSA3 first and initialise: `./easyrsa init-pki`~
