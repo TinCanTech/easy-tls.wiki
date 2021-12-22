@@ -13,3 +13,12 @@ With that in mind, Easy-TLS default mode is to create a unique TLS-Crypt-V2 key 
 - In this mode, it is also possible to create `sub` keys, which allow each Client to have more than one TLS-Crypt-V2 key per X509 certificate.
 
 Also, allowed are GROUP keys.  These are exactly the same as a standard TLS-Crypt-V2 Client key, except they are intended to be used by the same _class_ of clients. (You can arbitrarily chose the class of choice. eg. `family`)
+
+Server TLS-Crypt-V2 keys can are free to span any hierarchy (On my TODO list).
+
+Client TLS-Crypt-V2 keys are then subject to the access rules which Easy-TLS can leverage.
+
+The simplest level of access policy is the Easy-TLS `disabled-list`.  Any TLS-Crypt-V2 key can be `disabled/enabled` immediately via this list.
+
+
+
