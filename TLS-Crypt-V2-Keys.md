@@ -67,7 +67,7 @@ Note:
 
 ## Easy-TLS No-CA mode (Easy-RSA not required)
 
-**Note**: To use self-signed certificates created by No-CA Mode, requires **OpenVPN 2.6.0**
+**Note**: To use self-signed certificates, created by Easy-TLS No-CA Mode, requires **OpenVPN 2.6.0**
 
 To use Easy-TLS in No-CA mode, initialize Easy-TLS like so: `./easytls init no-ca`
 
