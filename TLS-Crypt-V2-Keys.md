@@ -53,10 +53,10 @@ Now, there are seven levels of defence which the Server can be set to:<br>
 - `[4]` Medium-High - Do not require clients to push a HWADDR.<br>
   TLS-Crypt-V2 keys without a Hardware-address can connect.<br>
 
-- [5] High - Require all clients to push a HWADDR.<br>
+- `[5]` High - Require all clients to push a HWADDR.<br>
   TLS-Crypt-v2 keys without a HWADDR can connect but must push a HWADDR.<br>
 
-- [6] Very-High - HWADDR verification is enforced on all clients.<br>
+- `[6]` Very-High - HWADDR verification is enforced on all clients.<br>
   TLS-Crypt-V2 key must have a HWADDR and client must push a HWADDR.<br>
 
 Note:
