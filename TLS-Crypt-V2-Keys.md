@@ -23,6 +23,8 @@ Easy-TLS default mode policy is to create a unique TLS-Crypt-V2 key per X509 Ser
 
 - Client TLS-Crypt-V2 keys are then subject to the access rules which Easy-TLS can leverage.
 
+See: [**`Easy-TLS Normal mode`**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
+
 ----
 
 ## Easy-TLS No-CA mode (Easy-RSA not required)
@@ -31,6 +33,8 @@ Easy-TLS No-CA mode policy is to create a unique TLS-Crypt-V2 key per X509 Serve
 
 With these certificates, in place of a regular PKI, you can now create your TLS-Crypt-V2 key suite.<br>
 (Standard TLS-Auth and TLS-Crypt also work in No-CA mode)<br>
+
+See: [**`Easy-TLS No-CA mode`**](https://github.com/TinCanTech/easy-tls/wiki/no-ca-mode)
 
 ----
 
