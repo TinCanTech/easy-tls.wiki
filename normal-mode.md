@@ -1,4 +1,5 @@
-# Quick Start in normal mode
+This page describes how to use Easy-TLS in Normal mode.
+# Easy-TLS normal mode
 You must setup your Easy-RSA PKI first.
 * Required files:
   - CA certificate `pki/ca.crt`
