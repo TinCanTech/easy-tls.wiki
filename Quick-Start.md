@@ -1,6 +1,5 @@
 ## Before you begin: 
   * In **Normal mode**, Easy-TLS requires that you have installed OpenVPN and Easy-RSA.<br>
-  * In **No-CA mode**, Easy-TLS only requires that you have installed OpenVPN.<br>
     **Note**: If you are using Windows then Easy-TLS **always** requires Easy-RSA.
 
 ### Start like this:
@@ -21,10 +20,4 @@
   `./easytls help abb` - Show abbreviations<br>
   `./easytls help config` - Show configuration elements<br>
 
-[**Quick start guide: Client only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Client-only-No-CA-mode)
-
-[**Quick start guide: Server only No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Server-Only-No-CA-mode)
-
-[**Quick start guide: Full No CA mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Full-No-CA-mode)
-
-[**Quick start guide: Normal mode**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Normal-mode)
+[**Quick start guide: Normal mode**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
