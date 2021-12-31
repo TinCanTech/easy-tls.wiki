@@ -44,7 +44,8 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
   ./easytls build-tls-crypt-v2-group-client \
       <SERVER_KEY_NAME> <CLIENT_GROUP_NAME> <HWADDR> <HWADDR> <IP-RANGE> <IP-RANGE>
   ```
-- `<CLIENT_GROUP_NAME>` is completely arbitrary. `family`,`friends`, `planets` or departments. The choice is yours. 
+- `<CLIENT_GROUP_NAME>` is completely arbitrary.<br>
+  `family`,`friends`, `planets` or departments. The choice is yours. 
 - Abbreviation: `bc2gc`<br>
 
 - **Note**: If you already have a TLS-Crypt-V2 Server key then use that name for `<SERVER_KEY_NAME>`
