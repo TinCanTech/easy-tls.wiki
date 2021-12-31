@@ -32,7 +32,8 @@ eg. `Accounts`, `Sales`, `UK-Sales` or `Family` and `Friends`
   ./easytls build-tls-crypt-v2-group-server \
       <SERVER_GROUP_NAME>
   ```
-
+- `<SERVER_GROUP_NAME>` is a top level personal/professional domain.<br>
+  I use one single TLS-Crypt-V2 Server key for all my personal servers. (Three servers ;-)
 - Abbreviation: `bc2gs`<br>
 
 **Client**:
