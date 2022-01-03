@@ -12,6 +12,10 @@
 
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
 
+[**Easy-TLS Normal Mode**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
+
+[**Easy-TLS No-CA Mode**](https://github.com/TinCanTech/easy-tls/wiki/no-ca-mode) - Requires **Openvpn-2.6.0**
+
 Information: [**tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
 
 Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Guides)
