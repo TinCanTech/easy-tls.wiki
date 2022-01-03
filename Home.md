@@ -16,7 +16,6 @@ Information: [**tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/w
 
 Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Guides)
 
-### [**Easy-TLS No-CA mode**](https://github.com/TinCanTech/easy-tls/wiki/No-CA-Mode)
 
 
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
