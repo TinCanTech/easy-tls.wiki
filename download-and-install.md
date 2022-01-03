@@ -33,6 +33,3 @@ For full support, you will also need these scripts for use by your OpenVPN Serve
 
 + **Not required** - [**`easytls-conntrac.lib`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-conntrac.lib)<br>
   This script is used by Openvpn-Server to manage connection tracking.
-
-Alternatively, you can use the latest Easy-TLS installation zip file here:
-https://github.com/TinCanTech/easy-tls/releases
