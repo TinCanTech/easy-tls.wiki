@@ -24,14 +24,5 @@ Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quic
 
 [**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)<br>
 
-[**Configure and use `easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-cryptv2-verify)
 
-- [**disabled list**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy-=-disabled-list)<br>
-
-- [**X509 checks which can be performed during TLS verification phase**](https://github.com/TinCanTech/easy-tls/wiki/X509-checks-which-can-be-performed-during-TLS-verification-phase)<br>
-
-[**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-client-connect)
-- [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Hardware-Address-Access-Policy)<br>
-
-[**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
 
