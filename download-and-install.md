@@ -38,4 +38,4 @@ For full support, you will also need these scripts for use by your OpenVPN Serve
 
 To start configuring the Server-side scripts above, use `./easytls script` inter-active menu.<br>
 
-To use Easy-TLS, please see the help.  
+To use Easy-TLS, please see `help`.  
