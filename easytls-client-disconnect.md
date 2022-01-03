@@ -1,0 +1,1 @@
+This page describes how to configure and use `easytls-client-disconnect.sh`
