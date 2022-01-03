@@ -50,6 +50,4 @@ Note: Levels `2, 4 and 5` may not work with some Client apps. (eg: Android)
 [**Configure and use `easytls-client-connect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-client-connect)
 - [**Hardware Address Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Hardware-Address-Access-Policy)<br>
 
-[**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
-
 [**Configure and use `easytls-client-disconnect.sh`**](https://github.com/TinCanTech/easy-tls/wiki/easytls-client-disconnect)
