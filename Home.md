@@ -22,6 +22,8 @@ Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quic
 
 [**Multiple TLS Crypt V2 Keys per X509 Certificate**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-TLS-Crypt-V2-Keys-per-X509-Certificate)
 
+[**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
+
 [**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)<br>
 
 
