@@ -12,7 +12,7 @@
 
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
 
-[**INFO: tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
+Information: [**tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
 
 
 
