@@ -13,7 +13,8 @@ This page describes the various way to install Easy-TLS.
 ### Client
 Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) to a new folder or Easy-RSA folder.<br>
 This is the only file that a Client can use. (Generally, clients do not require **any** Easy-TLS files)<br>
-All TLS-keys and Inline files are produced by the Server.
+All TLS-keys are produced by the Server.<br>
+A Client can use Easy-TLS to create a self-signed certificate/key pair.
 
 ### Server
 Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) to a new folder or Easy-RSA folder.<br>
