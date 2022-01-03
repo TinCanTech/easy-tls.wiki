@@ -11,11 +11,11 @@ This page describes the various way to install Easy-TLS.
   Default: `C:\Program Files\Openvpn\easy-rsa`
 
 ### Client
-Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to a new folder or Easy-RSA folder.<br>
+Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) to a new folder or Easy-RSA folder.<br>
 These are the only files that a Client can use. (Generally, clients do not require **any** Easy-TLS files)
 
 ### Server
-Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to a new folder or Easy-RSA folder.<br>
+Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) to a new folder or Easy-RSA folder.<br>
 
 For full support, you will also need these scripts for use by your OpenVPN Server:
 + [**`easytls-cryptv2-verify.sh`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-cryptv2-verify.sh)<br>
