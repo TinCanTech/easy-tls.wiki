@@ -3,8 +3,9 @@ This page describes how to build a TLS-Crypt-v2 key
 ### Build a SERVER GROUP TLS-Crypt-V2 key (Recommended)
 A SERVER GROUP key is a unique type of key because it is **not** associated with any X509 certificate. It is free to be used by **any and all** of your servers. (It has similar usage to a Certificate Authority Key `ca.key`)
 - **Command line**:<br>
-  - `./easytls build-tls-crypt-v2-group-server <group-server-name>`<br>
+  - `./easytls build-tls-crypt-v2-group-server <server-GROUP-name>`<br>
 - **Notes**:
+  - `<server-GROUP-name>` can be any name at all. I recommend something which encompasses your entire organisation.
   - To `--inline` this key, you must first have an X509 Server certificate to associate it with.
 
 ### Build a SERVER TLS-Crypt-V2 key (Has limitations)
