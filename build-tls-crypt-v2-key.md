@@ -22,6 +22,3 @@ This type of key is identical to a SERVER GROUP key, with the exception that Eas
   - `--sub-key=<NAME>` Create a **TLS-Crypt-V2-Client-Sub-key** file.
   - `--custom-group=<GROUP-NAME>` Use a **Custom-Group**
   - You can also add multiple [**`filter-address`**](https://github.com/TinCanTech/easy-tls/wiki/filter-addresses) fields to this key.
-
-### Bonus
-- In No-CA mode the peer-fingerprints have been automatically shared.
