@@ -1,5 +1,11 @@
 This page describes how to build a TLS-Crypt-v2 key
 
+### How TLS-Crypr-V2 keys work (Brief)
+Use OpenVPN to build a TLS-Crypt-V2 Server key.  This key has no prerequisites, it comes free.<br>
+Use OpenVPN to build a TLS-Crypt-V2 Client key, which is encrypted by the Server key.
+Only the server can unwrap a client TLS-Crypt-V2 key, the client cannot.
+See: https://github.com/OpenVPN/openvpn/blob/master/doc/tls-crypt-v2.txt
+
 ### Build a SERVER GROUP TLS-Crypt-V2 key (Recommended)
 A SERVER GROUP key is a **unique** type of key because it is **not** associated with any X509 certificate. It is free to be used by **any and all** of your servers. (It has similar usage to a Certificate-Authority Key `ca.key`)
 - **Command line**:<br>
@@ -9,7 +15,7 @@ A SERVER GROUP key is a **unique** type of key because it is **not** associated 
   - `<server-GROUP-name>` can be any name at all. I recommend something which encompasses your entire organisation.
   - To `--inline` this key, you must first have an X509 Server certificate to associate it with.<br>
     This is similar, in principle, to the Three Branches of Government. `(lol)`<br>
-    1. Build a free TLS-Key, which can be used by any Server.
+    1. Build a free server-GROUP TLS-Key, which can be used by any Server.
     1. Build a Server X509-Certificate, which will be used by a server.
     1. Create an association between the TLS-key and X509-Certificate **via** an `inline` file.
 
