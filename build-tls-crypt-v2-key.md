@@ -1,9 +1,9 @@
 This page describes how to build a TLS-Crypt-v2 key
 
 ### How TLS-Crypr-V2 keys work (Brief)
-Use OpenVPN to build a TLS-Crypt-V2 Server key.  This key has no prerequisites, it comes free.<br>
-Use OpenVPN to build a TLS-Crypt-V2 Client key, which is encrypted by the Server key.
-Only the server can unwrap a client TLS-Crypt-V2 key, the client cannot.
+Use OpenVPN to build a TLS-Crypt-V2 Server key.  This key has no prerequisites, it is **Free**.<br>
+Use OpenVPN to build a TLS-Crypt-V2 Client key, which is encrypted by the Server key.<br>
+Only the server can unwrap a client TLS-Crypt-V2 key, the client cannot.<br>
 See: https://github.com/OpenVPN/openvpn/blob/master/doc/tls-crypt-v2.txt
 
 ### Build a SERVER GROUP TLS-Crypt-V2 key (Recommended)
