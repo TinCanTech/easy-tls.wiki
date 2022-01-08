@@ -7,7 +7,11 @@ A SERVER GROUP key is a **unique** type of key because it is **not** associated 
 - **Abbreviation**: `bc2gs`
 - **Notes**:
   - `<server-GROUP-name>` can be any name at all. I recommend something which encompasses your entire organisation.
-  - To `--inline` this key, you must first have an X509 Server certificate to associate it with.
+  - To `--inline` this key, you must first have an X509 Server certificate to associate it with.<br>
+    This is similar, in principle, to the Three Branches of Government. `(lol)`<br>
+    1. Build a free TLS-Key, which can be used by any Server.
+    1. Build a Server X509-Certificate, which will be used by a server.
+    1. Create an association between the TLS-key and X509-Certificate **via** an `inline` file.
 
 ### Build a SERVER TLS-Crypt-V2 key (Has limitations)
 This type of key is identical to a SERVER GROUP key, with the exception that Easy-TLS associates this key with a specific X509 Server certificate. (Due to my lack of time, it was found to be simpler to create SERVER GROUP keys, instead of rewriting code, to allow moving these keys around.  I recommend that you use a SERVER GROUP key)
