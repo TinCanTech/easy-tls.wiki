@@ -1,6 +1,7 @@
 # Easy-TLS temporary directory
-The temporary directory is used by Easy-TLS server scripts to share TLS-Crypt-V2 key metadata <br>
-from `easytls-cryptv2-verify.sh` to `easytls-client-connect.sh` and `easytls-client-disconnect.sh`.
+The temporary directory is used by Easy-TLS server scripts to share TLS-Crypt-V2 key metadata.<br>
+- From `easytls-cryptv2-verify.sh` 
+  - To `easytls-client-connect.sh` and `easytls-client-disconnect.sh`.
 
 Recommended settings are: <br>
 * **Linux** using `systemd` <br>
