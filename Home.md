@@ -12,7 +12,7 @@
 
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration) - Configuring Easy-TLS.
 
-[**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage) - Windows requirements.
+[**Windows Requirements**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Requirements) - Windows specifics.
 
 ----
 
