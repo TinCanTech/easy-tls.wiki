@@ -16,11 +16,11 @@
 
 [**TLS-Crypt-V2 Key hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy) - A high level view of TLS-Crypt-V2 Key hierarchy.
 
+[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impetuous, a cheat sheet..
+
 ----
 
 ### Building TLS-Crypt-V2 Keys
-
-[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impetuous, a cheat sheet..
 
 [**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) - Building TLS-Crypt-V2 Keys in more detail.
 
