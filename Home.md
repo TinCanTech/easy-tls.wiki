@@ -18,7 +18,7 @@
 
 ### Creating Keys
 
-[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - All you need.
+[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impatient, a cheat sheet..
 
 [**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) Building TLS-Crypt-V2 Keys in more detail.
 
