@@ -8,11 +8,11 @@
 
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
-[**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
+[**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install) - Simple installation instructions.
 
-[**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration)
+[**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration) - Configuring Easy-TLS.
 
-[**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
+[**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage) - Windows requirements.
 
 ----
 
