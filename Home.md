@@ -6,7 +6,7 @@
 
 ### Getting started
 
-## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/Introduction) - Old introduction.
+[**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/Introduction) - Old introduction.
 
 [**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install) - Simple installation instructions.
 
