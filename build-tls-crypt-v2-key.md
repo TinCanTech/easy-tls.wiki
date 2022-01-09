@@ -15,7 +15,6 @@ A SERVER GROUP key is a **unique** type of key because it is **not** associated 
   - `<server-GROUP-name>` Any single contiguous word.<br>
     I recommend something which encompasses your entire organisation.
 - **Notes**:
-  - `<server-GROUP-name>` can be any name at all. 
   - To `--inline` this key, you must first have an X509 Server certificate to associate it with.<br>
     This is similar, in principle, to the Three Branches of Government. `(lol)`<br>
     1. Build a free server-GROUP TLS-Key, which can be used by any Server.
