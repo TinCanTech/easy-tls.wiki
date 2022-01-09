@@ -46,8 +46,6 @@ https://github.com/TinCanTech/easy-tls/wiki/TODO
 
 [**Easy-TLS No-CA Mode**](https://github.com/TinCanTech/easy-tls/wiki/no-ca-mode) - Requires **Openvpn-2.6.0**
 
-Information: [**tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
-
 Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Guides)
 
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
