@@ -36,7 +36,7 @@
 
 ### Creating `inline` files
 
-https://github.com/TinCanTech/easy-tls/wiki/TODO
+[**`inline` TLS Crypt Keys**](https://github.com/TinCanTech/easy-tls/wiki/inline-tls-crypt-v2-key) - `inline` TLS-Crypt-V2 Keys in more detail.
 
 ----
 
