@@ -1,2 +1,2 @@
-- ~~Inline GROUP keys~~
+- Inline GROUP keys
 - Migrating from Old TLS Keys
