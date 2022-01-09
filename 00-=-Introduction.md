@@ -1,7 +1,7 @@
 Easy-TLS script does **not** require `root` access to your system.
 - `easytls` - For building your TLS environment.<br>
 
-Easy-TLS Server-side verification scripts **do** need `root` access to your system because they run under Openvpn:
+Easy-TLS Server-side verification scripts require the same access to your system as your Openvpn Server:
 - `easytls-cryptv2-verify.sh` - TLS-Crypt-V2 key verification and access tool.
 - `easytls-client-connect.sh` - Hardware-address verification and access and connection tracking tool.
 - `easytls-client-disconnect.sh` - Connection tracking tool.
