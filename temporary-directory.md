@@ -4,7 +4,7 @@ from `easytls-cryptv2-verify.sh` to `easytls-verify.sh` and `easytls-client-conn
 
 Recommended settings are: <br>
 * **Linux** using `systemd` <br>
-  Use `/tmp` which is protected by `systemd`:`PrivateTmp=true` <br>
+  Use `/tmp` which is protected by `systemd`**:**`PrivateTmp=true` <br>
   Configure: `./easytls config tmp.dir /tmp` (This is set by default) <br>
 
 * **Linux** using `sysV` <br>
