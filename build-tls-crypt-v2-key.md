@@ -44,7 +44,7 @@ This type of key is identical to a SERVER GROUP key, with the exception that Eas
   - `--inline` Create a corresponding `.inline` file.
   - `--sub-key=<NAME>` Create a **TLS-Crypt-V2-Client-Sub-key** file.
   - `--custom-group=<GROUP-NAME>` Use a **Custom-Group**
-  - You can also add multiple [**`filter-address`**](https://github.com/TinCanTech/easy-tls/wiki/filter-addresses) fields to this key.
+  - You can also add multiple [**`filter-address`**](https://github.com/TinCanTech/easy-tls/wiki/filter-addresses) fields to this key. However, this is unlikely to be value for a GROUP key.
 
 ### Build a CLIENT TLS-Crypt-V2 key
 - **Command line**:<br>
