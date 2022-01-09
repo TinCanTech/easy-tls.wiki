@@ -6,7 +6,7 @@ Using Easy-TLS, each TLS-Crypt-V2 Client GROUP Key can be individually `disabled
 These keys can be `disabled` and `enabled` on-the-fly, without requiring a Server to reload or restart.<br>
 This allows groups of users to be effectively _herded_ from server to server, given a little time.<br>
 
-**Standard**: One Server Key per Server.
+### **Standard**: One Server Key per Server.
 ```
 ===[*]: OpenVPN Server
     |
@@ -21,7 +21,7 @@ This allows groups of users to be effectively _herded_ from server to server, gi
          ...
 ```
 
-**Alternate**: One Server Key per Data-Centre
+### **Alternate**: One Server Key per Data-Centre
 ```
 ===[*]: [Server-Master-Key-HELIOS]: Single Server GROUP key.
     |
