@@ -20,7 +20,7 @@
 
 ### Creating TLS-Crypt-V2 Keys
 
-[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impatient, a cheat sheet..
+[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impetuous, a cheat sheet..
 
 [**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) - Building TLS-Crypt-V2 Keys in more detail.
 
