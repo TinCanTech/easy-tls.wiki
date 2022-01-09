@@ -6,11 +6,17 @@
 
 [**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
 
-[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - Includes TLS-Crypt-V2 GROUP keys.
-
 [**Configuration**](https://github.com/TinCanTech/easy-tls/wiki/Configuration)
 
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
+
+----
+
+[**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet)
+
+[**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key)
+
+----
 
 [**Easy-TLS Normal Mode**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
 
