@@ -18,11 +18,17 @@
 
 ----
 
-### Creating TLS-Crypt-V2 Keys
+### Building TLS-Crypt-V2 Keys
 
 [**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impetuous, a cheat sheet..
 
 [**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) - Building TLS-Crypt-V2 Keys in more detail.
+
+----
+
+### Creating TLS-Crypt-V2 `inline` files
+
+[**`inline` Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/inline-tls-crypt-v2-key) - `inline` TLS-Crypt-V2 Keys in more detail.
 
 ----
 
@@ -31,12 +37,6 @@
 [**Build and `inline` TLS Auth Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-auth)
 
 [**Build and `inline` TLS Crypt Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt)
-
-----
-
-### Creating `inline` files
-
-[**`inline` TLS Crypt Keys**](https://github.com/TinCanTech/easy-tls/wiki/inline-tls-crypt-v2-key) - `inline` TLS-Crypt-V2 Keys in more detail.
 
 ----
 
