@@ -12,7 +12,7 @@ A SERVER GROUP key is a **unique** type of key because it is **not** associated 
   - `./easytls build-tls-crypt-v2-group-server <server-GROUP-name>`<br>
 - **Abbreviation**: `bc2gs`
 - **Parameters**:
-  - `<server-GROUP-name>` Any single contiguous word.<br>
+  - `<server-GROUP-name>` - Any single contiguous word.<br>
     I recommend something which encompasses your entire organisation.
 - **Notes**:
   - To `--inline` this key, you must first have an X509 Server certificate to associate it with.<br>
@@ -26,14 +26,20 @@ This type of key is identical to a SERVER GROUP key, with the exception that Eas
 - **Command line**:<br>
   - `./easytls build-tls-crypt-v2-server <server-name>`<br>
 - **Abbreviation**: `bc2s`
+- **Parameters**:
+  - `<server-name>` - X509 Certificate Common-Name of your Server.<br>
 - **Options**:
   - `--inline` - Create a corresponding `inline` file.
 
 ### Build a CLIENT GROUP TLS-Crypt-V2 key
 
 - **Command line**:<br>
-  - `./easytls build-tls-crypt-v2-group-client <server-|group|-name> <client-name>`
+  - `./easytls build-tls-crypt-v2-group-client <server-|GROUP|-name> <client-GROUP-name>`
 - **Abbreviation**: `bc2c`
+- **Parameters**:
+  - `<server-|group|-name>` - `<server-GROUP-name>` **or** X509 Certificate `<server-name>`.
+  - `<client-GROUP-name>` - Any single contiguous word.<br>
+    I recommend something memorable, such as `Familty` or `Friends` etc.
 - **Options**:
   - `--inline` Create a corresponding `.inline` file.
   - `--sub-key=<NAME>` Create a **TLS-Crypt-V2-Client-Sub-key** file.
