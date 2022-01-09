@@ -10,38 +10,38 @@ This allows groups of users to be effectively _herded_ from server to server, gi
 ```
 ===[*]: OpenVPN Server
     |
-    +-> [S-HELIOS]: Single Server GROUP key.
+    +-> [Server-Key-HELIOS]: Single Server GROUP key.
          |
-         +-> [C1-Mercury]: Client GROUP key #1 Family. (x6 users)
+         +-> [Client-Key-#1-Mercury]: Client GROUP key #1 Family. (x6 users)
          |
-         +-> [C2-Venus]: Client GROUP key #2 Friends. (x11 users)
+         +-> [Client-Key-#2-Venus]: Client GROUP key #2 Friends. (x11 users)
          |
-         +-> [C3-Mars]: Client GROUP key #3 Other. (x3 users)
+         +-> [Client-Key-#3-Mars]: Client GROUP key #3 Other. (x3 users)
          |
          ...
 ```
 
 **Alternate**: One Server Key per Data-Centre
 ```
-===[*]: [S-HELIOS]: Single Server GROUP key.
+===[*]: [Server-Master-Key-HELIOS]: Single Server GROUP key.
     |
     +-> OpenVPN Server #1
     |    |
-    |    +-> [C1-Mercury]: Client GROUP key #1 Family. (x6 users)
+    |    +-> [Client-Key-#1-Mercury]: Client GROUP key #1 Family. (x6 users)
     |    |
-    |    +-> [C2-Venus]: Client GROUP key #2 Friends. (x11 users)
+    |    +-> [Client-Key-#2-Venus]: Client GROUP key #2 Friends. (x11 users)
     |    |
-    |    +-> [*C3-Mars]: Client GROUP key #3 Other. (x3 users)
+    |    +-> [**Client-Key-#3-Mars**]: Client GROUP key #3 Other. (x3 users)
     |    |
     |    ...
     |
     +-> OpenVPN Server #2
     |    |
-    |    +-> [*C3-Mars]: Client GROUP key #3 Other. (x3 users)
+    |    +-> [**Client-Key-#3-Mars**]: Client GROUP key #3 Other. (x3 users)
     |    |
-    |    +-> [C4-Jupiter]: Client GROUP key #4 Office. (x2 users)
+    |    +-> [Client-Key-#4-Jupiter]: Client GROUP key #4 Office. (x2 users)
     |    |
-    |    +-> [C5-Saturn]: Client GROUP key #5 Remote#1 (x1 users)
+    |    +-> [Client-Key-#5-Saturn]: Client GROUP key #5 Remote#1 (x1 users)
     |    |
     |    ...
     |
