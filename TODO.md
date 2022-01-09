@@ -1,2 +1,3 @@
 - Inline GROUP keys
 - Migrating from Old TLS Keys
+- https://github.com/TinCanTech/easy-tls/wiki/custom-group
