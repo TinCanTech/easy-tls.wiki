@@ -24,6 +24,8 @@
 
 ----
 
+### Other guides under construction.
+
 [**Easy-TLS Normal Mode**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
 
 [**Easy-TLS No-CA Mode**](https://github.com/TinCanTech/easy-tls/wiki/no-ca-mode) - Requires **Openvpn-2.6.0**
