@@ -15,3 +15,5 @@ Recommended settings are: <br>
 
 * **Windows** <br>
   Use `C:\Windows\Temp` (This is set by default, any directory is suitable) <br>
+
+For a busy Server, it may be more suitable to use a virtual media.
