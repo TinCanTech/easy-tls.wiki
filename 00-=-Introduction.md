@@ -21,7 +21,7 @@ Supports all "popular" OS:
 * Minimum requirement: All code must be compatible with EasyRSA3 for Windows.
 
 ## Installation:
-* Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) and [**`easytls-openssl.cnf`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls-openssl.cnf) to your `easyrsa3` working directory.<br>
+* Download: [**`easytls`**](https://github.com/TinCanTech/easy-tls/blob/master/easytls) to your `easyrsa3` working directory.<br>
 * Windows users must start Easy-RSA using `EasyRSA-Start.bat` to start the shell<br>
   and then use `./easytls` in the same way you would use `./easyrsa`.
 
