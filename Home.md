@@ -24,6 +24,12 @@
 
 ----
 
+### Creating `inline` files
+
+https://github.com/TinCanTech/easy-tls/wiki/TODO
+
+----
+
 ### Other guides under construction.
 
 [**Easy-TLS Normal Mode**](https://github.com/TinCanTech/easy-tls/wiki/normal-mode)
