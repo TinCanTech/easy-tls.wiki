@@ -16,7 +16,7 @@
 
 ----
 
-### TLS-Cryp-V2 Keys
+### TLS-Crypt-V2 Keys
 
 [**Introduction to TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/tls-crypt-v2-key-intro)
 
