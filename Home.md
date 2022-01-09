@@ -14,7 +14,7 @@
 
 [**Windows Requirements**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Requirements) - Windows specifics.
 
-[**TLS-Crypt-V2 Key hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
+[**TLS-Crypt-V2 Key hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy) - A high level view of TLS-Crypt-V2 Key hierarchy.
 
 ----
 
