@@ -8,9 +8,9 @@ Recommended settings are: <br>
   Configure: `./easytls config tmp.dir /tmp` (This is set by default) <br>
 
 * **Linux** using `sysV` <br>
-  Use `/var/tmp` (Any subdirectory of `/var` is suitable) <br>
-  Configure: `./easytls config tmp.dir /var/tmp` <br>
-  This directory must be created by root: `sudo mkdir /var/tmp` <br>
+  Use `/var/easytls` (Any subdirectory of `/var` is suitable) <br>
+  Configure: `./easytls config tmp.dir /var/easytls` <br>
+  This directory must be created by root: `sudo mkdir /var/easytls` <br>
 
 * **Windows** <br>
   Use `C:\Windows\Temp` (This is set by default, any directory is suitable) <br>
