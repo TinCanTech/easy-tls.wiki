@@ -6,7 +6,7 @@
 
 ### Getting started
 
-## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
+## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/Introduction) - Old introduction.
 
 [**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install) - Simple installation instructions.
 
@@ -20,7 +20,7 @@
 
 [**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet) - For the impatient, a cheat sheet..
 
-[**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) Building TLS-Crypt-V2 Keys in more detail.
+[**Build Various TLS-Crypt-V2 Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-tls-crypt-v2-key) - Building TLS-Crypt-V2 Keys in more detail.
 
 ----
 
@@ -54,7 +54,7 @@ Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quic
 
 [**Multiple CUSTOM_GROUP per TLS-Crypt-V2 Server Key**](https://github.com/TinCanTech/easy-tls/wiki/Multiple-Custom-Group-per-TLS-Crypt-V2-Server-Key)
 
-[**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)<br>
+[**Metadata Access Policy**](https://github.com/TinCanTech/easy-tls/wiki/Metadata-Access-Policy)
 
 
 
