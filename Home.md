@@ -2,6 +2,10 @@
 
 [To do list.](https://github.com/TinCanTech/easy-tls/wiki/TODO)
 
+----
+
+### Getting started
+
 ## [**Introduction**](https://github.com/TinCanTech/easy-tls/wiki/00-=-Introduction)
 
 [**download-and-install**](https://github.com/TinCanTech/easy-tls/wiki/download-and-install)
@@ -11,6 +15,8 @@
 [**Windows Usage**](https://github.com/TinCanTech/easy-tls/wiki/Windows-Usage)
 
 ----
+
+### Creating Keys
 
 [**cheatSheet**](https://github.com/TinCanTech/easy-tls/wiki/cheatSheet)
 
