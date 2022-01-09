@@ -31,6 +31,7 @@
 [**Build and `inline` TLS Crypt Keys**](https://github.com/TinCanTech/easy-tls/wiki/build-and-inline-tls-crypt)
 
 ----
+
 ### Creating `inline` files
 
 https://github.com/TinCanTech/easy-tls/wiki/TODO
@@ -46,8 +47,6 @@ https://github.com/TinCanTech/easy-tls/wiki/TODO
 Information: [**tlscryptv2-hierarchy**](https://github.com/TinCanTech/easy-tls/wiki/tlscryptv2-hierarchy)
 
 Index: [**Quick start guides**](https://github.com/TinCanTech/easy-tls/wiki/Quick-Start-Guides)
-
-
 
 [**Configuring Easy-TLS Server side Authentication scripts**](https://github.com/TinCanTech/easy-tls/wiki/server-authentication-scripts)
 
