@@ -6,7 +6,7 @@
   - **TLS-Crypt-V2 Client Key Metadata** - This data is **very unlikely** to change.
   - Precise **`inline`** file specification - This specification is _unlikely_ to change..
 
-However, the functionality of **`easytls`** is still in development, things **can and do** change..
+  However, the functionality of **`easytls`** is still in development, things **can and do** change..
 
 ----
 
