@@ -1,6 +1,6 @@
 # Welcome to the Easy-TLS wiki
 
-![caution-badge](https://github.com/TinCanTech/easy-tls/raw/master/dev/easytls-caution.png)
+![CI](https://github.com/TinCanTech/easy-tls/raw/master/dev/easytls-caution.svg)
 
 - The core of Easy-TLS is built upon **two elements**:
   - **TLS-Crypt-V2 Client Key Metadata** - This data is **very unlikely** to change.
